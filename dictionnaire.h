@@ -1,1 +1,46 @@
+#pragma once
+
+#include<stdio.h>
+#include <stdlib.h>
+#include <string.h>
+
+typedef struct {
+	char* lettres;
+	int longueur;
+	int capacite;
+} Mot;
+
+/**
+* @brief Initialise un mot
+* @param[out] mot Mot à initaliser
+*/
+void init_mot(Mot* mot);
+
+/**
+* @brief Ajoute une lettre à un mot
+* @param[in,out] mot Mot dans lequel on ajoute un lettre
+* @param[in] lettre Lettre à ajouter
+*/
+void ajouter_lettre(Mot* mot, char lettre);
+
+/**
+* @brief Supprime un mot et libère sa place mémoire
+* @param[out] mot Mot à supprimer
+* @sa init_mot(Mot* mot)
+*/
+void supprimer_mot(Mot* mot);
+
+/**
+* @brief Vérifie si un mot existe dans le dictionnaire
+* @param[in] mot Mot à vérifier
+* @return Booléen indiquant si le mot existe dans le dictionnaire
+*/
+int mot_existe(char* mot);
+
+/**
+* @brief Vérifie si une chaine de caractère est le début d'un mot qui existe dans le dictionnaire
+* @param[in] mot Lettres à vérifier
+* @return Booléen indiquant si les lettres existent dans le dictionnaire
+*/
+int lettres_existent(char* mot);
 
