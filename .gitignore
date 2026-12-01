@@ -431,3 +431,4 @@ FodyWeavers.xsd
 *.fls
 *.fdb_latexmk
 *.synctex.gz
+*.exe
