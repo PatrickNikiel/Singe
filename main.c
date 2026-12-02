@@ -48,5 +48,7 @@ int main() {
     test_dictionnaire();
     printf("Tous les tests sont passes !");
 	printf("\n");
+	printf("test10\n");
+	printf("test10\n");
     return 0;
 }
