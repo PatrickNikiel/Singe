@@ -433,3 +433,4 @@ FodyWeavers.xsd
 *.synctex.gz
 *.exe
 *.vcxproj
+*.vcxproj*
