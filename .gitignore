@@ -432,3 +432,4 @@ FodyWeavers.xsd
 *.fdb_latexmk
 *.synctex.gz
 *.exe
+*.vcxproj
