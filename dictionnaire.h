@@ -11,7 +11,6 @@ typedef struct {
 } Mot;
 
 /**
-* test11
 * @brief Initialise un mot
 * @param[out] mot Mot à initaliser
 */

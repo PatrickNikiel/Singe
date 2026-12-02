@@ -12,7 +12,6 @@ void init_mot(Mot* mot) {
         return;
     }
     mot->lettres[0] = '\0';
-    return;
 }
 
 void ajouter_lettre(Mot* mot, char lettre) {
