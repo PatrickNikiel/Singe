@@ -1,11 +1,12 @@
 #include <stdio.h>
 #include <stdlib.h>
+#include <ctype.h>
 #include "dictionnaire.h"
 
 void init_mot(Mot* mot) {
     mot->longueur = 0;
     mot->capacite = 2;
-    mot->lettres = malloc(sizeof(char) * mot->capacite);
+    mot->lettres = (char*)malloc(sizeof(char) * mot->capacite);
     if (mot->lettres == NULL) {
         printf("Erreur mémoire");
         mot->capacite = 0;
@@ -40,6 +41,9 @@ void supprimer_mot(Mot* mot) {
     mot->lettres = NULL;
     mot->longueur = 0;
     mot->capacite = 0;
+    for (int i = 0;i < mot->longueur;++i) {
+        free(mot->lettres[i]);
+    }
     free(mot->lettres);
 }
 
