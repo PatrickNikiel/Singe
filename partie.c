@@ -41,6 +41,7 @@ void fin_de_la_manche(Partie* partie, Joueur* joueur) {
 	else {
 		for (int i = 0; i < partie->nbJoueurs;++i) {
 			printf("%d%c : %.2f; ", i+1,partie->ordre[i], partie->joueurs[i]->quarts * 0.25);
+			supprimer_mot(&partie->joueurs[i]->mot);
 			Mot mot;
 			init_mot(&mot);
 			partie->joueurs[i]->mot = mot;
