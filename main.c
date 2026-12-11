@@ -1,51 +1,23 @@
 #include <stdio.h>
-#include <string.h>
-#include <assert.h>
 
 #include "dictionnaire.h"
+#include "partie.h"
 
-void test_dictionnaire() {
-    Mot mot;
-
-    init_mot(&mot);
-
-    assert(mot.longueur == 0);
-    assert(mot.lettres[0] == '\0');
-
-    ajouter_lettre(&mot, 'a');
-
-    assert(mot.longueur == 1);
-    assert(strcmp(mot.lettres, "A") == 0);
-
-    ajouter_lettre(&mot, 'b');
-
-    assert(mot.longueur == 2);
-    assert(strcmp(mot.lettres, "AB") == 0);
-
-    assert(mot.lettres[2] == '\0');
-
-    ajouter_lettre(&mot, 'a');
-    ajouter_lettre(&mot, 'c');
-
-    assert(!mot_existe(&mot));
-    assert(lettres_existent(&mot));
-
-    ajouter_lettre(&mot, 'a');
-
-    assert(strcmp(mot.lettres, "ABACA") == 0);
-    assert(mot_existe(&mot));
-
-    ajouter_lettre(&mot, 'a');
-
-    assert(!mot_existe(&mot));
-    assert(!lettres_existent(&mot));
-
-    supprimer_mot(&mot);
-
+void tests() {
+	test_partie();
+	test_dictionnaire();
+	printf("Tous les tests sont passes !\n");
 }
 
-int main() {
-    test_dictionnaire();
-    printf("Tous les tests sont passes !\n");
-    return 0;
+int main(int argc, char* argv[]) {
+	tests();
+	Partie partie;
+	if (argc == 2) {
+		init_partie(&partie, argv[1]);
+	}
+	else {
+		printf("Executez le programme avec un argument");
+		exit(1);
+	}
+	return 0;
 }

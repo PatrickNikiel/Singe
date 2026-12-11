@@ -39,6 +39,9 @@ void ajouter_lettre(Mot* mot, char lettre) {
 }
 
 void supprimer_mot(Mot* mot) {
+    mot->longueur = 0;
+    mot->capacite = 0;
+    mot->lettres = NULL;
     for (int i = 0; i < mot->capacite;++i) free(mot->lettres[i]);
     free(mot->lettres);
 }

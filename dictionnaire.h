@@ -35,12 +35,13 @@ void supprimer_mot(Mot* mot);
 * @param[in] mot Mot à vérifier
 * @return Booléen indiquant si le mot existe dans le dictionnaire
 */
-int mot_existe(char* mot);
+int mot_existe(Mot* mot);
 
 /**
 * @brief Vérifie si une chaine de caractère est le début d'un mot qui existe dans le dictionnaire
 * @param[in] mot Lettres à vérifier
 * @return Booléen indiquant si les lettres existent dans le dictionnaire
 */
-int lettres_existent(char* mot);
+int lettres_existent(Mot* mot);
 
+void test_dictionnaire();
