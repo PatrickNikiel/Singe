@@ -44,7 +44,6 @@ void supprimer_mot(Mot* mot) {
     mot->longueur = 0;
     mot->capacite = 0;
     mot->lettres = NULL;
-    for (int i = 0; i < mot->capacite;++i) free(mot->lettres[i]);
     free(mot->lettres);
 }
 
@@ -106,8 +105,15 @@ void test_dictionnaire() {
     ajouter_lettre(&mot, 'c');
 
     assert(!mot_existe(&mot));
-    assert(lettres_existent(&mot, "ABACA"));
-    assert(!lettres_existent(&mot, "ABRACADABRA"));
+
+	Mot mot_test;
+	init_mot(&mot_test);
+	mot_test.lettres = "ABACA";
+
+    assert(lettres_existent(&mot, &mot_test));
+
+	mot_test.lettres = "ABRACADABRA";
+    assert(!lettres_existent(&mot, &mot_test));
 
     ajouter_lettre(&mot, 'a');
 
