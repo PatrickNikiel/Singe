@@ -4,6 +4,8 @@
 #include <stdlib.h>
 #include <string.h>
 
+enum{MAX_LETTRES=26};
+
 typedef struct {
 	char* lettres;
 	int longueur;
@@ -38,10 +40,13 @@ void supprimer_mot(Mot* mot);
 int mot_existe(Mot* mot);
 
 /**
-* @brief Vérifie si une chaine de caractère est le début d'un mot qui existe dans le dictionnaire
-* @param[in] mot Lettres à vérifier
+* @brief Vérifie si une chaine de caractère est le début d'un mot
+* @param[in] mot Mot auquel doivent appartenir les lettres
+* @param[in] lettres Lettres à vérifier
 * @return Booléen indiquant si les lettres existent dans le dictionnaire
 */
-int lettres_existent(Mot* mot);
+int lettres_existent(Mot* mot,Mot* lettres);
+
+void saisir_mot(Mot* mot);
 
 void test_dictionnaire();

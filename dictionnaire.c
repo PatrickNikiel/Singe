@@ -4,6 +4,8 @@
 #include <ctype.h>
 #include <assert.h>
 
+#pragma warning (disable:4996)
+
 void init_mot(Mot* mot) {
     mot->longueur = 0;
     mot->capacite = 2;
@@ -69,27 +71,15 @@ int mot_existe(Mot* mot) {
     return 0;
 }
 
-int lettres_existent(Mot* mot) {
-    FILE* fichier = fopen("ods4.txt", "r");
-    char ligne[100];
+int lettres_existent(Mot* mot, Mot* lettres) {
+    return(strncmp(mot->lettres, lettres->lettres, lettres->longueur) == 0);
+}
 
-    if (fichier == NULL) {
-        return -1;
-    }
-
-    while (fgets(ligne, sizeof(ligne), fichier) != NULL) {
-
-        /* Supprimer le retour à la ligne */
-        ligne[strcspn(ligne, "\n")] = '\0';
-
-        if (strncmp(ligne, mot->lettres, mot->longueur) == 0) {
-            fclose(fichier);
-            return 1;
-        }
-    }
-
-    fclose(fichier);
-    return 0;
+void saisir_mot(Mot* mot) {
+    char lettres[MAX_LETTRES];
+    scanf("%s", &lettres);
+    for (int i = 0; i < strlen(lettres); ++i) 
+        ajouter_lettre(mot, lettres[i]);
 }
 
 void test_dictionnaire() {
@@ -116,7 +106,8 @@ void test_dictionnaire() {
     ajouter_lettre(&mot, 'c');
 
     assert(!mot_existe(&mot));
-    assert(lettres_existent(&mot));
+    assert(lettres_existent(&mot, "ABACA"));
+    assert(!lettres_existent(&mot, "ABRACADABRA"));
 
     ajouter_lettre(&mot, 'a');
 
@@ -126,7 +117,6 @@ void test_dictionnaire() {
     ajouter_lettre(&mot, 'a');
 
     assert(!mot_existe(&mot));
-    assert(!lettres_existent(&mot));
 
     supprimer_mot(&mot);
 }

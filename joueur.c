@@ -3,34 +3,58 @@
 #include "partie.h"
 #pragma warning (disable:4996)
 
-void init_joueur(Joueur* joueur, int est_humain) {
+void init_joueur(Joueur* joueur, int est_humain, int numero) {
 	joueur->quarts = 0;
 	joueur->humain = est_humain;
+	joueur->numero = numero;
 	Mot mot;
 	init_mot(&mot);
 	joueur->mot = mot;
 }
 
 void joue(Joueur* joueur, Partie* partie) {
-	int numero_joueur = (partie->tour-1) % (partie->nbJoueurs) + 1;
-	printf("%d%c (%s)\n", numero_joueur, joueur->humain ? 'H' : 'R', joueur->mot.lettres);
+	printf("%d%c, (%s)\n", joueur->numero, joueur->humain ? 'H' : 'R', joueur->mot.lettres);
 	char input;
 	if (joueur->humain) {
 		scanf(" %c", &input);
 		if (input == '!') {
-			printf("le joueur %d abandonne la manche et prend un quart de singe\n", numero_joueur);
-			partie->tour = numero_joueur - 1;
+			printf("le joueur %d abandonne la manche et prend un quart de singe\n", joueur->numero);
 			fin_de_la_manche(partie, joueur);
 		}
-		/*
 		else if (input == '?') {
 
+			Joueur* joueur_interroge = partie->joueurs[(partie->tour + partie->nbJoueurs - 2)
+				% partie->nbJoueurs];
+
+			int n_joueur_interroge = joueur_interroge->numero;
+			char h_joueur_interroge = joueur_interroge->humain ? 'H':'R';
+
+			printf("%d%c, saisir le mot\n", n_joueur_interroge,h_joueur_interroge);
+			Mot mot;
+			init_mot(&mot);
+			saisir_mot(&mot);
+			if (!lettres_existent(&mot, &joueur_interroge->mot)) {
+				printf("le mot %s ne commence pas par les lettres attendues, le joueur %d%c prend un quart de singe\n",
+					mot.lettres, n_joueur_interroge, h_joueur_interroge);
+				supprimer_mot(&mot);
+				fin_de_la_manche(partie, joueur_interroge);
+			}
+			else if (!mot_existe(&mot)) {
+				printf("le mot %s n'existe pas, le joueur %d%c prend un quart de singe\n",
+					mot.lettres, n_joueur_interroge, h_joueur_interroge);
+				supprimer_mot(&mot);
+				fin_de_la_manche(partie, joueur_interroge);
+			}
+			else {
+				printf("le mot %s existe, le joueur %d%c prend un quart de singe\n",mot.lettres, joueur->numero,joueur->humain? 'H':'R');
+				supprimer_mot(&mot);
+				fin_de_la_manche(partie, joueur);
+			}
 		}
-		*/
 		else {
 			ajouter_lettre(&joueur->mot, input);
 			if (mot_existe(&joueur->mot)) {
-				printf("le mot %s existe et le joueur %d prend un quart de singe\n", joueur->mot.lettres, numero_joueur);
+				printf("le mot %s existe et le joueur %d prend un quart de singe\n", joueur->mot.lettres, joueur->numero);
 				fin_de_la_manche(partie, joueur);
 			}
 			else prochain_tour(partie);

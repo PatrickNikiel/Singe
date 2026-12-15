@@ -5,11 +5,12 @@ typedef struct Partie Partie;
 
 typedef struct Joueur {
 	int quarts;
+	int numero;
 	int humain;
 	Mot mot;
 } Joueur;
 
-void init_joueur(Joueur* joueur, int est_humain);
+void init_joueur(Joueur* joueur, int est_humain, int numero);
 
 /**
 * brief Permet au joueur actuel de choisir une action
