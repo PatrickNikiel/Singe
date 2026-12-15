@@ -79,7 +79,47 @@ $(function() { codefold.init(0); });
   <div class="headertitle"><div class="title">dictionnaire.h</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
+<a href="dictionnaire_8h.html">Go to the documentation of this file.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include&lt;stdio.h&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;stdlib.h&gt;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;string.h&gt;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span> </div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno"><a class="line" href="dictionnaire_8h.html#a06fc87d81c62e9abb8790b6e5713c55ba71fda5448ec39117d1546f5b9e8c9178">    7</a></span><span class="keyword">enum</span>{<a class="code hl_enumvalue" href="dictionnaire_8h.html#a06fc87d81c62e9abb8790b6e5713c55ba71fda5448ec39117d1546f5b9e8c9178">MAX_LETTRES</a>=26};</div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span> </div>
+<div class="foldopen" id="foldopen00009" data-start="{" data-end="};">
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno"><a class="line" href="struct_mot.html">    9</a></span><span class="keyword">typedef</span> <span class="keyword">struct </span>{</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno"><a class="line" href="struct_mot.html#ae2d2c6f08b5d8e3b0cac6b08dec40b14">   10</a></span>    <span class="keywordtype">char</span>* <a class="code hl_variable" href="struct_mot.html#ae2d2c6f08b5d8e3b0cac6b08dec40b14">lettres</a>;</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno"><a class="line" href="struct_mot.html#aea7987b0518b46924942a31607621bf7">   11</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="struct_mot.html#aea7987b0518b46924942a31607621bf7">longueur</a>;</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno"><a class="line" href="struct_mot.html#aee81397256a99ef791cba563e2321053">   12</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="struct_mot.html#aee81397256a99ef791cba563e2321053">capacite</a>;</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>} <a class="code hl_struct" href="struct_mot.html">Mot</a>;</div>
+</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span> </div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="keywordtype">void</span> <a class="code hl_function" href="dictionnaire_8h.html#abb3da851d23ac01a8b2291495edf9cee">init_mot</a>(<a class="code hl_struct" href="struct_mot.html">Mot</a>* mot);</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span> </div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="keywordtype">void</span> <a class="code hl_function" href="dictionnaire_8h.html#a4564e7878b2eb46404b414d723e299e8">ajouter_lettre</a>(<a class="code hl_struct" href="struct_mot.html">Mot</a>* mot, <span class="keywordtype">char</span> lettre);</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span><span class="keywordtype">void</span> <a class="code hl_function" href="dictionnaire_8h.html#a15a5a59cc46dd1f876ccb56ed1b9ca0f">supprimer_mot</a>(<a class="code hl_struct" href="struct_mot.html">Mot</a>* mot);</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span> </div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="keywordtype">int</span> <a class="code hl_function" href="dictionnaire_8h.html#a6da9cf412be5c3ea3d11c173fdcfda62">mot_existe</a>(<a class="code hl_struct" href="struct_mot.html">Mot</a>* mot);</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span> </div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="keywordtype">int</span> <a class="code hl_function" href="dictionnaire_8h.html#ac4792468c2cb0abaca0f8452a6ea646a">lettres_existent</a>(<a class="code hl_struct" href="struct_mot.html">Mot</a>* mot,<a class="code hl_struct" href="struct_mot.html">Mot</a>* lettres);</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span> </div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span><span class="keywordtype">void</span> <a class="code hl_function" href="dictionnaire_8h.html#a434bd5cad02b518172e56087e4ec590c">saisir_mot</a>(<a class="code hl_struct" href="struct_mot.html">Mot</a>* mot);</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span> </div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span><span class="keywordtype">void</span> <a class="code hl_function" href="dictionnaire_8h.html#ade4cab06ee6683c2c46a61c1ed8c5162">test_dictionnaire</a>();</div>
+<div class="ttc" id="adictionnaire_8h_html_a06fc87d81c62e9abb8790b6e5713c55ba71fda5448ec39117d1546f5b9e8c9178"><div class="ttname"><a href="dictionnaire_8h.html#a06fc87d81c62e9abb8790b6e5713c55ba71fda5448ec39117d1546f5b9e8c9178">MAX_LETTRES</a></div><div class="ttdeci">@ MAX_LETTRES</div><div class="ttdef"><b>Definition</b> dictionnaire.h:7</div></div>
+<div class="ttc" id="adictionnaire_8h_html_a15a5a59cc46dd1f876ccb56ed1b9ca0f"><div class="ttname"><a href="dictionnaire_8h.html#a15a5a59cc46dd1f876ccb56ed1b9ca0f">supprimer_mot</a></div><div class="ttdeci">void supprimer_mot(Mot *mot)</div><div class="ttdoc">Supprime un mot et libère sa place mémoire.</div><div class="ttdef"><b>Definition</b> dictionnaire.c:43</div></div>
+<div class="ttc" id="adictionnaire_8h_html_a434bd5cad02b518172e56087e4ec590c"><div class="ttname"><a href="dictionnaire_8h.html#a434bd5cad02b518172e56087e4ec590c">saisir_mot</a></div><div class="ttdeci">void saisir_mot(Mot *mot)</div><div class="ttdef"><b>Definition</b> dictionnaire.c:77</div></div>
+<div class="ttc" id="adictionnaire_8h_html_a4564e7878b2eb46404b414d723e299e8"><div class="ttname"><a href="dictionnaire_8h.html#a4564e7878b2eb46404b414d723e299e8">ajouter_lettre</a></div><div class="ttdeci">void ajouter_lettre(Mot *mot, char lettre)</div><div class="ttdoc">Ajoute une lettre à un mot.</div><div class="ttdef"><b>Definition</b> dictionnaire.c:21</div></div>
+<div class="ttc" id="adictionnaire_8h_html_a6da9cf412be5c3ea3d11c173fdcfda62"><div class="ttname"><a href="dictionnaire_8h.html#a6da9cf412be5c3ea3d11c173fdcfda62">mot_existe</a></div><div class="ttdeci">int mot_existe(Mot *mot)</div><div class="ttdoc">Vérifie si un mot existe dans le dictionnaire.</div><div class="ttdef"><b>Definition</b> dictionnaire.c:50</div></div>
+<div class="ttc" id="adictionnaire_8h_html_abb3da851d23ac01a8b2291495edf9cee"><div class="ttname"><a href="dictionnaire_8h.html#abb3da851d23ac01a8b2291495edf9cee">init_mot</a></div><div class="ttdeci">void init_mot(Mot *mot)</div><div class="ttdoc">Initialise un mot.</div><div class="ttdef"><b>Definition</b> dictionnaire.c:9</div></div>
+<div class="ttc" id="adictionnaire_8h_html_ac4792468c2cb0abaca0f8452a6ea646a"><div class="ttname"><a href="dictionnaire_8h.html#ac4792468c2cb0abaca0f8452a6ea646a">lettres_existent</a></div><div class="ttdeci">int lettres_existent(Mot *mot, Mot *lettres)</div><div class="ttdoc">Vérifie si une chaine de caractère est le début d'un mot.</div><div class="ttdef"><b>Definition</b> dictionnaire.c:73</div></div>
+<div class="ttc" id="adictionnaire_8h_html_ade4cab06ee6683c2c46a61c1ed8c5162"><div class="ttname"><a href="dictionnaire_8h.html#ade4cab06ee6683c2c46a61c1ed8c5162">test_dictionnaire</a></div><div class="ttdeci">void test_dictionnaire()</div><div class="ttdef"><b>Definition</b> dictionnaire.c:84</div></div>
+<div class="ttc" id="astruct_mot_html"><div class="ttname"><a href="struct_mot.html">Mot</a></div><div class="ttdef"><b>Definition</b> dictionnaire.h:9</div></div>
+<div class="ttc" id="astruct_mot_html_ae2d2c6f08b5d8e3b0cac6b08dec40b14"><div class="ttname"><a href="struct_mot.html#ae2d2c6f08b5d8e3b0cac6b08dec40b14">Mot::lettres</a></div><div class="ttdeci">char * lettres</div><div class="ttdef"><b>Definition</b> dictionnaire.h:10</div></div>
+<div class="ttc" id="astruct_mot_html_aea7987b0518b46924942a31607621bf7"><div class="ttname"><a href="struct_mot.html#aea7987b0518b46924942a31607621bf7">Mot::longueur</a></div><div class="ttdeci">int longueur</div><div class="ttdef"><b>Definition</b> dictionnaire.h:11</div></div>
+<div class="ttc" id="astruct_mot_html_aee81397256a99ef791cba563e2321053"><div class="ttname"><a href="struct_mot.html#aee81397256a99ef791cba563e2321053">Mot::capacite</a></div><div class="ttdeci">int capacite</div><div class="ttdef"><b>Definition</b> dictionnaire.h:12</div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>

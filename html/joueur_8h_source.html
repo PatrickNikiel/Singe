@@ -79,7 +79,35 @@ $(function() { codefold.init(0); });
   <div class="headertitle"><div class="title">joueur.h</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="fragment"></div><!-- fragment --></div><!-- contents -->
+<a href="joueur_8h.html">Go to the documentation of this file.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#include &quot;<a class="code" href="dictionnaire_8h.html">dictionnaire.h</a>&quot;</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span> </div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno"><a class="line" href="joueur_8h.html#a7ea5c1778f2c5b82bf15dd0c85eefdec">    4</a></span><span class="keyword">typedef</span> <span class="keyword">struct </span><a class="code hl_struct" href="struct_partie.html">Partie</a> <a class="code hl_struct" href="struct_partie.html">Partie</a>;</div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
+<div class="foldopen" id="foldopen00006" data-start="{" data-end="};">
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno"><a class="line" href="struct_joueur.html">    6</a></span><span class="keyword">typedef</span> <span class="keyword">struct </span><a class="code hl_struct" href="struct_joueur.html">Joueur</a> {</div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno"><a class="line" href="struct_joueur.html#a713283c894c151e57b4faeb2d26619ba">    7</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="struct_joueur.html#a713283c894c151e57b4faeb2d26619ba">quarts</a>;</div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno"><a class="line" href="struct_joueur.html#aff12f7a6edd374b1b1559a7388b4dda8">    8</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="struct_joueur.html#aff12f7a6edd374b1b1559a7388b4dda8">numero</a>;</div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno"><a class="line" href="struct_joueur.html#a58f1c1988b6390ff3dfc50461902202a">    9</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="struct_joueur.html#a58f1c1988b6390ff3dfc50461902202a">humain</a>;</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno"><a class="line" href="struct_joueur.html#adae54cbddbb9393125cc1c2b412b745e">   10</a></span>    <a class="code hl_struct" href="struct_mot.html">Mot</a> <a class="code hl_variable" href="struct_joueur.html#adae54cbddbb9393125cc1c2b412b745e">mot</a>;</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno"><a class="line" href="joueur_8h.html#ad2ad7f032ff7045e5e7b512a42878654">   11</a></span>} <a class="code hl_typedef" href="joueur_8h.html#ad2ad7f032ff7045e5e7b512a42878654">Joueur</a>;</div>
+</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span> </div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="keywordtype">void</span> <a class="code hl_function" href="joueur_8h.html#a4dcc58f1519f4cd9e1c35c8695ed13b8">init_joueur</a>(<a class="code hl_struct" href="struct_joueur.html">Joueur</a>* joueur, <span class="keywordtype">int</span> est_humain, <span class="keywordtype">int</span> numero);</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span> </div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="keywordtype">void</span> <a class="code hl_function" href="joueur_8h.html#a2c1fe0fafcc519ecb7eff3487b59e48b">joue</a>(<a class="code hl_struct" href="struct_joueur.html">Joueur</a>* joueur, <a class="code hl_struct" href="struct_partie.html">Partie</a>* partie);</div>
+<div class="ttc" id="adictionnaire_8h_html"><div class="ttname"><a href="dictionnaire_8h.html">dictionnaire.h</a></div></div>
+<div class="ttc" id="ajoueur_8h_html_a2c1fe0fafcc519ecb7eff3487b59e48b"><div class="ttname"><a href="joueur_8h.html#a2c1fe0fafcc519ecb7eff3487b59e48b">joue</a></div><div class="ttdeci">void joue(Joueur *joueur, Partie *partie)</div><div class="ttdef"><b>Definition</b> joueur.c:15</div></div>
+<div class="ttc" id="ajoueur_8h_html_a4dcc58f1519f4cd9e1c35c8695ed13b8"><div class="ttname"><a href="joueur_8h.html#a4dcc58f1519f4cd9e1c35c8695ed13b8">init_joueur</a></div><div class="ttdeci">void init_joueur(Joueur *joueur, int est_humain, int numero)</div><div class="ttdef"><b>Definition</b> joueur.c:6</div></div>
+<div class="ttc" id="ajoueur_8h_html_ad2ad7f032ff7045e5e7b512a42878654"><div class="ttname"><a href="joueur_8h.html#ad2ad7f032ff7045e5e7b512a42878654">Joueur</a></div><div class="ttdeci">struct Joueur Joueur</div></div>
+<div class="ttc" id="astruct_joueur_html"><div class="ttname"><a href="struct_joueur.html">Joueur</a></div><div class="ttdef"><b>Definition</b> joueur.h:6</div></div>
+<div class="ttc" id="astruct_joueur_html_a58f1c1988b6390ff3dfc50461902202a"><div class="ttname"><a href="struct_joueur.html#a58f1c1988b6390ff3dfc50461902202a">Joueur::humain</a></div><div class="ttdeci">int humain</div><div class="ttdef"><b>Definition</b> joueur.h:9</div></div>
+<div class="ttc" id="astruct_joueur_html_a713283c894c151e57b4faeb2d26619ba"><div class="ttname"><a href="struct_joueur.html#a713283c894c151e57b4faeb2d26619ba">Joueur::quarts</a></div><div class="ttdeci">int quarts</div><div class="ttdef"><b>Definition</b> joueur.h:7</div></div>
+<div class="ttc" id="astruct_joueur_html_adae54cbddbb9393125cc1c2b412b745e"><div class="ttname"><a href="struct_joueur.html#adae54cbddbb9393125cc1c2b412b745e">Joueur::mot</a></div><div class="ttdeci">Mot mot</div><div class="ttdef"><b>Definition</b> joueur.h:10</div></div>
+<div class="ttc" id="astruct_joueur_html_aff12f7a6edd374b1b1559a7388b4dda8"><div class="ttname"><a href="struct_joueur.html#aff12f7a6edd374b1b1559a7388b4dda8">Joueur::numero</a></div><div class="ttdeci">int numero</div><div class="ttdef"><b>Definition</b> joueur.h:8</div></div>
+<div class="ttc" id="astruct_mot_html"><div class="ttname"><a href="struct_mot.html">Mot</a></div><div class="ttdef"><b>Definition</b> dictionnaire.h:9</div></div>
+<div class="ttc" id="astruct_partie_html"><div class="ttname"><a href="struct_partie.html">Partie</a></div><div class="ttdef"><b>Definition</b> partie.h:8</div></div>
+</div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
 Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.10.0
