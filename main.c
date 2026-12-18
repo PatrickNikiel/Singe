@@ -2,10 +2,12 @@
 
 #include "dictionnaire.h"
 #include "partie.h"
+#include "joueur.h"
 
 void tests() {
 	test_partie();
 	test_dictionnaire();
+	test_joueur();
 	printf("Tous les tests sont passes !\n");
 }
 

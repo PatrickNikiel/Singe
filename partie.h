@@ -42,4 +42,7 @@ void free_partie(Partie* partie);
 */
 void fin_de_la_manche(Partie* partie, Joueur* joueur);
 
+/**
+ * @brief Test les fonctions du composant Partie
+*/
 void test_partie();

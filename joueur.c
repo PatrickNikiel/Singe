@@ -67,5 +67,9 @@ void joue(Joueur* joueur, Partie* partie) {
 }
 
 void free_joueur(Joueur* joueur) {
-	
+	free_mot(&joueur->mot);
+}
+
+void test_joueur() {
+
 }

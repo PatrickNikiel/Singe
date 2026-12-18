@@ -47,6 +47,13 @@ int mot_existe(Mot* mot);
 */
 int lettres_existent(Mot* mot,Mot* lettres);
 
+/**
+ * @brief Laisse l'utilisateur saisir un mot
+ * @param[in,out] mot Mot qui sera rempli par l'utilisateur
+*/
 void saisir_mot(Mot* mot);
 
+/**
+ * @brief Teste le composant dictionnaire
+*/
 void test_dictionnaire();
