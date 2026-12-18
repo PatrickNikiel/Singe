@@ -40,7 +40,7 @@ void ajouter_lettre(Mot* mot, char lettre) {
     mot->lettres[mot->longueur] = '\0';
 }
 
-void supprimer_mot(Mot* mot) {
+void free_mot(Mot* mot) {
     mot->longueur = 0;
     mot->capacite = 0;
     mot->lettres = NULL;
@@ -124,5 +124,5 @@ void test_dictionnaire() {
 
     assert(!mot_existe(&mot));
 
-    supprimer_mot(&mot);
+    free_mot(&mot);
 }

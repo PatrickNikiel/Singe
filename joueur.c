@@ -38,16 +38,16 @@ void joue(Joueur* joueur, Partie* partie) {
 			if (!lettres_existent(&mot, &joueur_interroge->mot)) {
 				printf("le mot %s ne commence pas par les lettres attendues, le joueur %d%c prend un quart de singe\n",
 					mot.lettres, n_joueur_interroge, h_joueur_interroge);
-				supprimer_mot(&mot);
+				free_mot(&mot);
 			}
 			else if (!mot_existe(&mot)) {
 				printf("le mot %s n'existe pas, le joueur %d%c prend un quart de singe\n",
 					mot.lettres, n_joueur_interroge, h_joueur_interroge);
-				supprimer_mot(&mot);
+				free_mot(&mot);
 			}
 			else {
 				printf("le mot %s existe, le joueur %d%c prend un quart de singe\n",mot.lettres, joueur->numero,joueur->humain? 'H':'R');
-				supprimer_mot(&mot);
+				free_mot(&mot);
 				perdant = joueur;
 			}
 			fin_de_la_manche(partie, perdant);
@@ -64,4 +64,8 @@ void joue(Joueur* joueur, Partie* partie) {
 
 	}
 	else prochain_tour(partie); // A modifier quand on programmera les robots.
+}
+
+void free_joueur(Joueur* joueur) {
+	
 }

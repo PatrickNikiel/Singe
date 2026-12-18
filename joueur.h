@@ -23,3 +23,5 @@ void init_joueur(Joueur* joueur, int est_humain, int numero);
 * @sa lettres_existent(Mot* mot)
 */
 void joue(Joueur* joueur, Partie* partie);
+
+void free_joueur(Joueur* joueur);

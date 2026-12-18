@@ -30,7 +30,7 @@ void ajouter_lettre(Mot* mot, char lettre);
 * @param[out] mot Mot à supprimer
 * @sa init_mot(Mot* mot)
 */
-void supprimer_mot(Mot* mot);
+void free_mot(Mot* mot);
 
 /**
 * @brief Vérifie si un mot existe dans le dictionnaire

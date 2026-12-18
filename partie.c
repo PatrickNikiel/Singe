@@ -27,7 +27,7 @@ void prochain_tour(Partie* partie) {
 void free_partie(Partie* partie) {
 	partie->state = PARTIE_OFF;
 	for (int i = 0; i < partie->nbJoueurs; ++i) {
-		free(partie->joueurs[i]);
+		free_joueur(partie->joueurs[i]);
 	}
 	free(partie->joueurs);
 }
@@ -37,7 +37,7 @@ void fin_de_la_manche(Partie* partie, Joueur* joueur) {
 	for (int i = 0; i < partie->nbJoueurs;++i) {
 		if (!partie->joueurs[i]->quarts) printf("%d%c : 0; ", i + 1, partie->ordre[i]);
 		else printf("%d%c : %.2f; ", i+1,partie->ordre[i], partie->joueurs[i]->quarts * 0.25);
-		supprimer_mot(&partie->joueurs[i]->mot);
+		free_mot(&partie->joueurs[i]->mot);
 	}
 	printf("\n");
 	if (joueur->quarts == 4) {
