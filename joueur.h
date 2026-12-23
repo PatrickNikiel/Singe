@@ -2,11 +2,13 @@
 #include "dictionnaire.h"
 
 typedef struct Partie Partie;
-
+/**
+ * @brief Représente un joueur
+*/
 typedef struct Joueur {
-	int quarts;
-	int numero;
-	int humain;
+	int quarts; ///< Quarts de singe */
+	int numero; ///< Numero du joueur */
+	int humain; ///< Est humain si est égal à 1, si non c'est un robot
 	Mot mot;
 } Joueur;
 

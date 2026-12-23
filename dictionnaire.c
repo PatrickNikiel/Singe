@@ -7,7 +7,7 @@
 #pragma warning (disable:4996)
 
 void init_mot(Mot* mot) {
-    mot->longueur = 0;
+		mot->longueur = 0;
     mot->capacite = 2;
     mot->lettres = (char*)malloc(sizeof(char) * mot->capacite);
     if (mot->lettres == NULL) {
