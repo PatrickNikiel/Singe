@@ -7,7 +7,6 @@ extern const char* const CHEMIN_DICTIONNAIRE;
 
 enum{MAX_LETTRES=26};
 
-
 typedef struct {
 	char precedent;
 	char prochain;
@@ -67,7 +66,7 @@ int lettres_existent(Mot* mot,Mot* lettres);
 */
 void saisir_mot(Mot* mot);
 
-Dictionnaire init_dictionnaire();
+void init_dictionnaire(Dictionnaire* dic);
 
 /**
  * @brief Teste le composant dictionnaire

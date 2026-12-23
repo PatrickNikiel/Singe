@@ -40,6 +40,7 @@ void fin_de_la_manche(Partie* partie, Joueur* joueur) {
 		free_mot(&partie->joueurs[i]->mot);
 	}
 	printf("\n");
+
 	if (joueur->quarts == 4) {
 		printf("La partie est finie\n");
 		free_partie(partie);
@@ -51,7 +52,6 @@ void fin_de_la_manche(Partie* partie, Joueur* joueur) {
 			partie->joueurs[i]->mot = mot;
 		}
 		partie->tour =joueur->numero-1;
-		prochain_tour(partie, ' ');
 	}
 }
 

@@ -83,16 +83,15 @@ void saisir_mot(Mot* mot) {
         ajouter_lettre(mot, lettres[i]);
 }
 
-Dictionnaire init_dictionnaire() {
-	Dictionnaire dic;
-	dic.totalProbas = 0;
-	dic.longueurMax = 0;
+void init_dictionnaire(Dictionnaire* dic) {
+	dic->totalProbas = 0;
+	dic->longueurMax = 0;
 
 	for (int a=0; a<MAX_LETTRES; a++) {
 		for (int b=0; b<MAX_LETTRES; b++) {
-			dic.probas[a*MAX_LETTRES+b].precedent = 'A'+a;
-			dic.probas[a*MAX_LETTRES+b].prochain = 'A'+b;
-			dic.probas[a*MAX_LETTRES+b].occurences = 0;
+			dic->probas[a*MAX_LETTRES+b].precedent = 'A'+a;
+			dic->probas[a*MAX_LETTRES+b].prochain = 'A'+b;
+			dic->probas[a*MAX_LETTRES+b].occurences = 0;
 		}
 	}
 
@@ -100,7 +99,6 @@ Dictionnaire init_dictionnaire() {
 	char ligne[100];
 
 	if (fichier == NULL) {
-		return dic;
 	}
 
 	while (fgets(ligne, sizeof(ligne), fichier) != NULL) {
@@ -108,21 +106,20 @@ Dictionnaire init_dictionnaire() {
 		char c = ligne[i];
 		while (ligne[i+1] != '\0') {
 			c = ligne[i];
-			++dic.probas[(c-'A')*MAX_LETTRES+ligne[i+1]].occurences;
+			++dic->probas[(c-'A')*MAX_LETTRES+ligne[i+1]].occurences;
+			++dic->totalProbas;
 			++i;
 		}
-		if (i > dic.longueurMax) {
-			dic.longueurMax = i;
+		if (i > dic->longueurMax) {
+			dic->longueurMax = i;
 		}
 	}
 	fclose(fichier);
 
-	return dic;
 }
 
 void test_dictionnaire() {
     Mot mot;
-
     init_mot(&mot);
 
     assert(mot.longueur == 0);
@@ -137,14 +134,12 @@ void test_dictionnaire() {
 
     assert(mot.longueur == 2);
     assert(strcmp(mot.lettres, "AB") == 0);
-
     assert(mot.lettres[2] == '\0');
 
     ajouter_lettre(&mot, 'a');
     ajouter_lettre(&mot, 'c');
 
     assert(!mot_existe(&mot));
-
 
 		Mot mot_test;
 		init_mot(&mot_test);
@@ -153,11 +148,12 @@ void test_dictionnaire() {
     assert(lettres_existent(&mot, &mot_test));
 
 		mot_test.lettres = "ABRACADABRA";
-    assert(!lettres_existent(&mot, &mot_test));
+
+    assert(!lettres_existent(&mot_test, &mot));
 
     ajouter_lettre(&mot, 'a');
 
-    assert(strcmp(mot.lettres, "ABACA") == 0);
+    assert(!strcmp(mot.lettres, "ABACA"));
     assert(mot_existe(&mot));
 
     ajouter_lettre(&mot, 'a');
@@ -166,7 +162,11 @@ void test_dictionnaire() {
 
     free_mot(&mot);
 
-		Dictionnaire dic = init_dictionnaire();
-		printf("coucou");
-		printf("%d", dic.longueurMax);
+		Dictionnaire dic;
+		init_dictionnaire(&dic);
+	
+		assert(dic.longueurMax == 15);
+		assert(dic.totalProbas > 0);
+		assert(dic.probas[('A'-'A')*MAX_LETTRES+'C'].occurences > 0);
+
 }

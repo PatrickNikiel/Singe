@@ -1,4 +1,5 @@
 #include "robot.h"
+#include "dictionnaire.h"
 #include <assert.h>
 #include <math.h>
 
@@ -18,6 +19,11 @@ int doit_bluffer(Robot *robot, int tour) {
 		}
 	}
 	return 0;
+}
+
+char bluff(Robot *rob, Partie* partie, Dictionnaire* dic) {
+
+	return 'A';
 }
 
 int doit_demander(Robot* robot) {
