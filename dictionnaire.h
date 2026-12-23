@@ -1,10 +1,24 @@
 #pragma once
+extern const char* const CHEMIN_DICTIONNAIRE;
 
 #include<stdio.h>
 #include <stdlib.h>
 #include <string.h>
 
 enum{MAX_LETTRES=26};
+
+
+typedef struct {
+	char precedent;
+	char prochain;
+	int occurences;
+} Probabilite;
+
+typedef struct {
+	Probabilite probas[26*26];
+	int totalProbas;
+	int longueurMax;
+} Dictionnaire;
 
 typedef struct {
 	char* lettres;
@@ -52,6 +66,8 @@ int lettres_existent(Mot* mot,Mot* lettres);
  * @param[in,out] mot Mot qui sera rempli par l'utilisateur
 */
 void saisir_mot(Mot* mot);
+
+Dictionnaire init_dictionnaire();
 
 /**
  * @brief Teste le composant dictionnaire

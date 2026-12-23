@@ -23,9 +23,9 @@ void init_partie(Partie* partie, char* ordre);
 /**
  * @brief Avance d'un tour la partie, donne la main au prochain joueur/robot
  * @param[in,out] partie Partie dans laquelle se passe le jeu
+ * @param[in] action_forcee Execute l'action a la place du prochain joueur si elle n'est pas egale a un espace
  */
-void prochain_tour(Partie* partie);
-
+void prochain_tour(Partie* partie, const char action_forcee);
 /**
 * @brief Supprime la partie et libère sa place mémoire
 * @param[out] mot Partie à supprimer

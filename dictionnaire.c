@@ -4,6 +4,8 @@
 #include <ctype.h>
 #include <assert.h>
 
+const char* const CHEMIN_DICTIONNAIRE = "ods4.txt";
+
 #pragma warning (disable:4996)
 
 void init_mot(Mot* mot) {
@@ -27,7 +29,7 @@ void ajouter_lettre(Mot* mot, char lettre) {
     if (mot->longueur + 1 >= mot->capacite) {
         mot->capacite *= 2;
         tmp = (char*)realloc(mot->lettres,
-            sizeof(char) * mot->capacite);
+				sizeof(char) * mot->capacite);
         if (tmp == NULL) {
             mot->capacite /= 2;
             printf("Erreur mémoire");
@@ -48,7 +50,7 @@ void free_mot(Mot* mot) {
 }
 
 int mot_existe(Mot* mot) {
-    FILE* fichier = fopen("ods4.txt", "r");
+    FILE* fichier = fopen(CHEMIN_DICTIONNAIRE, "r");
     char ligne[100];
 
     if (fichier == NULL) {
@@ -81,6 +83,43 @@ void saisir_mot(Mot* mot) {
         ajouter_lettre(mot, lettres[i]);
 }
 
+Dictionnaire init_dictionnaire() {
+	Dictionnaire dic;
+	dic.totalProbas = 0;
+	dic.longueurMax = 0;
+
+	for (int a=0; a<MAX_LETTRES; a++) {
+		for (int b=0; b<MAX_LETTRES; b++) {
+			dic.probas[a*MAX_LETTRES+b].precedent = 'A'+a;
+			dic.probas[a*MAX_LETTRES+b].prochain = 'A'+b;
+			dic.probas[a*MAX_LETTRES+b].occurences = 0;
+		}
+	}
+
+	FILE* fichier = fopen(CHEMIN_DICTIONNAIRE, "r");
+	char ligne[100];
+
+	if (fichier == NULL) {
+		return dic;
+	}
+
+	while (fgets(ligne, sizeof(ligne), fichier) != NULL) {
+		int i = 0;
+		char c = ligne[i];
+		while (ligne[i+1] != '\0') {
+			c = ligne[i];
+			++dic.probas[(c-'A')*MAX_LETTRES+ligne[i+1]].occurences;
+			++i;
+		}
+		if (i > dic.longueurMax) {
+			dic.longueurMax = i;
+		}
+	}
+	fclose(fichier);
+
+	return dic;
+}
+
 void test_dictionnaire() {
     Mot mot;
 
@@ -106,13 +145,14 @@ void test_dictionnaire() {
 
     assert(!mot_existe(&mot));
 
-	Mot mot_test;
-	init_mot(&mot_test);
-	mot_test.lettres = "ABACA";
+
+		Mot mot_test;
+		init_mot(&mot_test);
+		mot_test.lettres = "ABACA";
 
     assert(lettres_existent(&mot, &mot_test));
 
-	mot_test.lettres = "ABRACADABRA";
+		mot_test.lettres = "ABRACADABRA";
     assert(!lettres_existent(&mot, &mot_test));
 
     ajouter_lettre(&mot, 'a');
@@ -125,4 +165,8 @@ void test_dictionnaire() {
     assert(!mot_existe(&mot));
 
     free_mot(&mot);
+
+		Dictionnaire dic = init_dictionnaire();
+		printf("coucou");
+		printf("%d", dic.longueurMax);
 }

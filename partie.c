@@ -13,15 +13,15 @@ void init_partie(Partie* partie, char* ordre) {
 	partie->joueurs = malloc(sizeof(Joueur*) * partie->nbJoueurs);
 	for (int i = 0; i < partie->nbJoueurs; i++) {
 		partie->joueurs[i] = malloc(sizeof(Joueur));
-		init_joueur(partie->joueurs[i], ordre[i] == 'H',i+1);
+		init_joueur(partie->joueurs[i], ordre[i] == 'H', i+1);
 	}
 }
 
-void prochain_tour(Partie* partie) {
+void prochain_tour(Partie* partie, char action_forcee) {
 	Joueur* actif;
 	actif = partie->joueurs[partie->tour % partie->nbJoueurs];
 	++partie->tour;
-	joue(actif, partie);
+	joue(actif, partie, action_forcee);
 }
 
 void free_partie(Partie* partie) {
@@ -51,7 +51,7 @@ void fin_de_la_manche(Partie* partie, Joueur* joueur) {
 			partie->joueurs[i]->mot = mot;
 		}
 		partie->tour =joueur->numero-1;
-		prochain_tour(partie);
+		prochain_tour(partie, ' ');
 	}
 }
 
@@ -59,17 +59,20 @@ void test_partie() {
 	Partie partie;
 
 	init_partie(&partie, "HH"); // Pour tester le '?' tant que l'on n'a pas fait les robots.
-	/*
-	assert(partie.nbJoueurs == 4);
+	assert(partie.nbJoueurs == 2);
 	assert(partie.tour == 0);
-	assert(partie.joueurs[0]->quarts == 0);
-	assert(partie.joueurs[0]->humain == 0);
+	assert(partie.joueurs[0]->humain == 1);
 	assert(partie.joueurs[1]->humain == 1);
+	assert(partie.joueurs[0]->quarts == 0);
+	assert(!strcmp("HH", partie.ordre));
+
+	/*
 	assert(partie.joueurs[3]->quarts == 0);
-	assert(!strcmp("RHRH", partie.ordre));
 	*/
 
-	prochain_tour(&partie);
+	prochain_tour(&partie, 'A');
+	printf("hello ending !!");
+
 
 	//free_partie(&partie);
 	//assert(partie.state == PARTIE_OFF);
