@@ -1,9 +1,11 @@
 #include <stdio.h>
+#include <stdlib.h>
 
 #include "dictionnaire.h"
 #include "partie.h"
 #include "joueur.h"
 #include "robot.h"
+#include <time.h>
 
 void tests() {
 	test_dictionnaire();
@@ -14,7 +16,9 @@ void tests() {
 }
 
 int main(int argc, char* argv[]) {
+	srand(time(NULL));
 	tests();
+
 	Partie partie;
 	if (argc == 2) {
 		init_partie(&partie, argv[1]);
