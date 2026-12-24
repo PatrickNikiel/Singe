@@ -175,10 +175,10 @@ void test_dictionnaire() {
 	init_dictionnaire(&dic);
 	/*
 
-	assert(dic.longueurMax == 15);
-	assert(dic.totalProbas > 0);
-	assert(dic.probas[('A'-'A')*MAX_LETTRES+'C'].occurences > 0);
-	*/
+		 assert(dic.longueurMax == 15);
+		 assert(dic.totalProbas > 0);
+		 assert(dic.probas[('A'-'A')*MAX_LETTRES+'C'].occurences > 0);
+		 */
 
 	free_dictionnaire(&dic);
 	printf("Test dictionnaire reussi\n");

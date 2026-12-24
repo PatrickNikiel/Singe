@@ -14,10 +14,10 @@ typedef struct Partie {
 } Partie;
 
 /**
-* @brief Commence la partie
-* @param[in,out] partie Partie dans laquelle se passe le jeu
-* @param[in] ordre Ordre des joueurs et des robots dans lequels ils vont jouer
-*/
+ * @brief Commence la partie
+ * @param[in,out] partie Partie dans laquelle se passe le jeu
+ * @param[in] ordre Ordre des joueurs et des robots dans lequels ils vont jouer
+ */
 void init_partie(Partie* partie, char* ordre);
 
 /**
@@ -27,22 +27,22 @@ void init_partie(Partie* partie, char* ordre);
  */
 void prochain_tour(Partie* partie, const char action_forcee);
 /**
-* @brief Supprime la partie et libère sa place mémoire
-* @param[out] mot Partie à supprimer
-* @sa init_partie(Partie* partie)
-*/
+ * @brief Supprime la partie et libère sa place mémoire
+ * @param[out] mot Partie à supprimer
+ * @sa init_partie(Partie* partie)
+ */
 void free_partie(Partie* partie);
 
 /**
-* @brief Termine la manche
-* @param[in,out] partie Partie dont on termine une manche
-* @param[in,out] joueur Joueur qui a perdu la manche
-* @sa free_partie(Partie* partie)
-* @sa prochain_tour(Partie* partie)
-*/
+ * @brief Termine la manche
+ * @param[in,out] partie Partie dont on termine une manche
+ * @param[in,out] joueur Joueur qui a perdu la manche
+ * @sa free_partie(Partie* partie)
+ * @sa prochain_tour(Partie* partie)
+ */
 void fin_de_la_manche(Partie* partie, Joueur* joueur);
 
 /**
  * @brief Test les fonctions du composant Partie
-*/
+ */
 void test_partie();

@@ -68,8 +68,8 @@ void test_partie() {
 	assert(!strcmp("HH", partie.ordre));
 
 	/*
-	assert(partie.joueurs[3]->quarts == 0);
-	*/
+		 assert(partie.joueurs[3]->quarts == 0);
+		 */
 
 	prochain_tour(&partie, 'A');
 
