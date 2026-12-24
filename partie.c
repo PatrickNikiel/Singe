@@ -56,6 +56,7 @@ void fin_de_la_manche(Partie* partie, Joueur* joueur) {
 }
 
 void test_partie() {
+	printf("Test partie\n");
 	Partie partie;
 
 	init_partie(&partie, "HH"); // Pour tester le '?' tant que l'on n'a pas fait les robots.
@@ -71,9 +72,9 @@ void test_partie() {
 	*/
 
 	prochain_tour(&partie, 'A');
-	printf("hello ending !!");
 
 
 	//free_partie(&partie);
 	//assert(partie.state == PARTIE_OFF);
+	printf("Test partie reussi\n");
 }

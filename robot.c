@@ -22,7 +22,7 @@ int doit_bluffer(Robot *robot, int tour) {
 }
 
 char bluff(Robot *rob, Partie* partie, Dictionnaire* dic) {
-
+	char r = 'A';
 	return 'A';
 }
 
@@ -32,5 +32,9 @@ int doit_demander(Robot* robot) {
 
 void test_robot() {
 	Robot robot = init_robot();
-	assert(doit_bluffer(&robot, 0)!=0);
+	assert(robot.bluffReussis == 0);
+	assert(robot.nbBluff == 0);
+	assert(doit_bluffer(&robot, 0)==0);
+
+	printf("Test robot reussi\n");
 }

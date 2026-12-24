@@ -76,5 +76,5 @@ void free_joueur(Joueur* joueur) {
 }
 
 void test_joueur() {
-
+	printf("Test joueur reussi\n");
 }

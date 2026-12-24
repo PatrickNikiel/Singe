@@ -14,7 +14,7 @@ typedef struct {
 } Probabilite;
 
 typedef struct {
-	Probabilite probas[26*26];
+	Probabilite* probas;
 	int totalProbas;
 	int longueurMax;
 } Dictionnaire;
