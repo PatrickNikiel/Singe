@@ -20,8 +20,10 @@ int main(int argc, char* argv[]) {
 	tests();
 
 	Partie partie;
+	Dictionnaire dictionnaire;
 	if (argc == 2) {
-		init_partie(&partie, argv[1]);
+		init_dictionnaire(&dictionnaire);
+		init_partie(&partie, argv[1], &dictionnaire);
 		while (partie.state != PARTIE_OFF) {
 			prochain_tour(&partie, ' ');
 		}

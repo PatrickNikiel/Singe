@@ -1,6 +1,8 @@
 #include <stdio.h>
 #include "joueur.h"
+#include "dictionnaire.h"
 #include "partie.h"
+#include "robot.h"
 #pragma warning (disable:4996)
 
 void init_joueur(Joueur* joueur, int est_humain, int numero) {
@@ -10,6 +12,7 @@ void init_joueur(Joueur* joueur, int est_humain, int numero) {
 	Mot mot;
 	init_mot(&mot);
 	joueur->mot = mot;
+	init_robot(&joueur->robot);
 }
 
 
@@ -46,28 +49,39 @@ void interroge(Partie* partie, Joueur* joueur) {
 void joue(Joueur* joueur, Partie* partie, char action_forcee) {
 	printf("%d%c, (%s)\n", joueur->numero, joueur->humain ? 'H' : 'R', joueur->mot.lettres);
 	char input = action_forcee;
-	if (joueur->humain) {
-		if (action_forcee == ' ') {
+	if (action_forcee == ' ') {
+		if (joueur->humain) {
 			scanf(" %c", &input);
 		}
-		if (input == '!') {
-			printf("le joueur %d abandonne la manche et prend un quart de singe\n", joueur->numero);
-			fin_de_la_manche(partie, joueur);
-		}
-		else if (input == '?') {
-			interroge(partie, joueur);
-		}
 		else {
-			ajouter_lettre(&joueur->mot, input);
-			if (mot_existe(&joueur->mot)) {
-				printf("le mot %s existe et le joueur %d prend un quart de singe\n", joueur->mot.lettres, joueur->numero);
-				fin_de_la_manche(partie, joueur);
+			if (doit_demander(&joueur->robot, partie->tour)) {
+				input = '?';
 			}
+			else {
+				if (doit_bluffer(&joueur->robot, partie->tour)) {
+					input = bluff(&joueur->robot, partie->dic, 'A');
+				}
+				else {
+					input = complete(&joueur->robot, "AB");
+				}
+			}
+			printf("%c\n", input);
 		}
+	}
 
+	if (input == '!') {
+		printf("le joueur %d abandonne la manche et prend un quart de singe\n", joueur->numero);
+		fin_de_la_manche(partie, joueur);
+	}
+	else if (input == '?') {
+		interroge(partie, joueur);
 	}
 	else {
-		// A modifier quand on programmera les robots.
+		ajouter_lettre(&joueur->mot, input);
+		if (mot_existe(&joueur->mot)) {
+			printf("le mot %s existe et le joueur %d prend un quart de singe\n", joueur->mot.lettres, joueur->numero);
+			fin_de_la_manche(partie, joueur);
+		}
 	}
 }
 

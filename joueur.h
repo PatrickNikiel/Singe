@@ -1,5 +1,6 @@
 #pragma once
 #include "dictionnaire.h"
+#include "robot.h"
 
 typedef struct Partie Partie;
 /**
@@ -9,6 +10,7 @@ typedef struct Joueur {
 	int quarts; ///< Quarts de singe */
 	int numero; ///< Numero du joueur */
 	int humain; ///< Est humain si est égal à 1, si non c'est un robot
+	Robot robot; ///< Information du robot si il n'est pas humain
 	Mot mot;
 } Joueur;
 

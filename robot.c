@@ -4,26 +4,29 @@
 #include <math.h>
 #include <stdlib.h>
 
-Robot init_robot() {
-	Robot rob;
-	rob.nbBluff = 0;
-	rob.bluffReussis = 0;
-	return rob;
+void init_robot(Robot* rob) {
+	rob->nbBluff = 0;
+	rob->bluffReussis = 0;
+	rob->nbDemandes = 0;
+	rob->demandesReussies = 0;
 }
 
-int doit_bluffer(Robot *robot, int tour) {
-	if (robot->nbBluff > 0) {
-		float taux = (float) robot->bluffReussis/robot->nbBluff;
-		taux = pow(sqrt(taux), sqrt(tour));
-		if (taux > 0.5f) {
-			return 1;
-		}
+int decision(int reussis, int total, int tour) {
+	float taux = (float) reussis/(total+1);
+	taux = pow(sqrt(taux), sqrt(tour));
+	float random = ((rand()%100)+1)/100.0f;
+	if (random > taux) {
+		return 1;
 	}
 	return 0;
 }
 
-char bluff(Robot *rob, Dictionnaire* dic) {
-	char precedent = 'A'-'A';
+int doit_bluffer(Robot *robot, int tour) {
+	return decision(robot->bluffReussis, robot->nbBluff, tour);
+}
+
+char bluff(Robot *rob, Dictionnaire* dic, char precedent) {
+	precedent = precedent-'A';
 	int total = 0;
 	for (int i=0; i<MAX_LETTRES; i++) {
 		total += dic->probas[precedent*MAX_LETTRES+i].occurences;
@@ -38,19 +41,34 @@ char bluff(Robot *rob, Dictionnaire* dic) {
 	return r+'A';
 }
 
-int doit_demander(Robot* robot) {
-	return 1;
+int doit_demander(Robot* robot, int tour) {
+	return decision(robot->demandesReussies, robot->nbDemandes, tour);
+}
+
+char complete(Robot* rob, char* mot) {
+	char* lettres;
+	lettres = lettres_suivante(mot);
+	int random = rand()%(strlen(lettres)-1);
+	free(lettres);
+	return lettres[random];
 }
 
 void test_robot() {
-	Robot robot = init_robot();
+	Robot robot;
+	init_robot(&robot);
 	assert(robot.bluffReussis == 0);
 	assert(robot.nbBluff == 0);
-	assert(doit_bluffer(&robot, 0)==0);
+	assert(robot.demandesReussies == 0);
+	assert(robot.nbDemandes == 0);
+	robot.bluffReussis = 1;
+	robot.nbBluff = 10;
 
 	Dictionnaire dic;
 	init_dictionnaire(&dic);
 
-	char choice = bluff(&robot, &dic);
+	char choice = bluff(&robot, &dic, 'A');
 	assert(choice >= 'A' && choice <= 'Z');
+	
+	printf("Test robot reussi");
+
 }

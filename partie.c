@@ -1,11 +1,12 @@
 #include "partie.h"
+#include "dictionnaire.h"
 #include "joueur.h"
 #include <assert.h>
 #include <stdlib.h>
 #include <string.h>
 #include <stdio.h>
 
-void init_partie(Partie* partie, char* ordre) {
+void init_partie(Partie* partie, char* ordre, Dictionnaire* dic) {
 	partie->state = PARTIE_ON;
 	partie->ordre = ordre;
 	partie->nbJoueurs = strlen(ordre);
@@ -58,8 +59,10 @@ void fin_de_la_manche(Partie* partie, Joueur* joueur) {
 void test_partie() {
 	printf("Test partie\n");
 	Partie partie;
-
-	init_partie(&partie, "HH"); // Pour tester le '?' tant que l'on n'a pas fait les robots.
+	Dictionnaire dic;
+	init_dictionnaire(&dic);
+	init_partie(&partie, "HH", &dic); // Pour tester le '?' tant que l'on n'a pas fait les robots.
+	
 	assert(partie.nbJoueurs == 2);
 	assert(partie.tour == 0);
 	assert(partie.joueurs[0]->humain == 1);

@@ -122,6 +122,55 @@ void init_dictionnaire(Dictionnaire* dic) {
 	fclose(fichier);
 }
 
+char* lettres_suivante(char* mot) {
+	FILE* fichier = fopen(CHEMIN_DICTIONNAIRE, "r");
+	char ligne[100];
+	char* resultats;
+	resultats = malloc(sizeof(char)*MAX_LETTRES);
+	for (int i=0; i<MAX_LETTRES; i++) {
+		resultats[i] = '\0';
+	}
+
+	if (fichier == NULL) {
+		return resultats;
+	}
+
+	int i = 0;
+	int mot_len = strlen(mot);
+	while (fgets(ligne, sizeof(ligne), fichier) != NULL) {
+		i = 0;
+		while (ligne[i] != '\0' && mot[i] != '\0' && ligne[i] == mot[i]) {
+			i++;
+		}
+		if (i == 0) break;
+	
+		if (i >= mot_len) {
+			int res_len = strlen(resultats);
+			char lettre = ligne[i];
+			if (res_len == 0) {
+				resultats[0] = lettre;
+				continue;
+			}
+			if (res_len > 24) {
+				break;
+			}
+			for (int j=0; j<=res_len ;j++) {
+				if (resultats[j] == lettre) {
+					break;
+				}
+				else if (resultats[j] == '\0') {
+					resultats[j] = lettre;
+					break;
+				}
+			}
+		}
+	}
+
+	fclose(fichier);
+	return resultats;
+
+}
+
 void free_dictionnaire(Dictionnaire* dic) {
 	free(dic->probas);
 }
@@ -173,12 +222,16 @@ void test_dictionnaire() {
 
 	Dictionnaire dic;
 	init_dictionnaire(&dic);
-	/*
+	assert(dic.longueurMax == 16);
+	assert(dic.totalProbas == 4057279);
+	assert(dic.probas[('A'-'A')*MAX_LETTRES+'C'].occurences > 0);
 
-		 assert(dic.longueurMax == 15);
-		 assert(dic.totalProbas > 0);
-		 assert(dic.probas[('A'-'A')*MAX_LETTRES+'C'].occurences > 0);
-		 */
+
+	char* lettres = lettres_suivante("ACA");
+	printf("%s", lettres);
+	assert(strcmp(lettres, "BCDGJLNRTU")==0);
+	free(lettres);
+	printf("lettres: [%s]", lettres);
 
 	free_dictionnaire(&dic);
 	printf("Test dictionnaire reussi\n");

@@ -68,6 +68,8 @@ void saisir_mot(Mot* mot);
 
 void init_dictionnaire(Dictionnaire* dic);
 
+char* lettres_suivante(char* mot);
+
 /**
  * @brief Teste le composant dictionnaire
  */

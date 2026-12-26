@@ -1,5 +1,6 @@
 #pragma once
 
+#include "dictionnaire.h"
 typedef struct Joueur Joueur;
 
 //Etats de la partie
@@ -11,14 +12,16 @@ typedef struct Partie {
 	int nbJoueurs;
 	Joueur** joueurs;
 	char* ordre;
+	Dictionnaire* dic;
 } Partie;
 
 /**
  * @brief Commence la partie
  * @param[in,out] partie Partie dans laquelle se passe le jeu
  * @param[in] ordre Ordre des joueurs et des robots dans lequels ils vont jouer
+ * @param[in] ordre Dictionnaire utilisée pour le lancement de la partie
  */
-void init_partie(Partie* partie, char* ordre);
+void init_partie(Partie* partie, char* ordre, Dictionnaire* dic);
 
 /**
  * @brief Avance d'un tour la partie, donne la main au prochain joueur/robot
