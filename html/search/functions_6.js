@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['prochain_5ftour_0',['prochain_tour',['../partie_8c.html#a39ed07e32e6d742596c3bc3722574e77',1,'prochain_tour(Partie *partie):&#160;partie.c'],['../partie_8h.html#a39ed07e32e6d742596c3bc3722574e77',1,'prochain_tour(Partie *partie):&#160;partie.c']]]
+  ['prochain_5ftour_0',['prochain_tour',['../partie_8h.html#a3029cd782441f365113f19d70ee42bec',1,'partie.c']]]
 ];

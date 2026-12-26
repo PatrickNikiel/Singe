@@ -3,12 +3,11 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.10.0"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>Quart de Singe: Référence du fichier dictionnaire.c</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="jquery.js"></script>
-<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
@@ -31,28 +30,49 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Généré par Doxygen 1.10.0 -->
+<!-- Généré par Doxygen 1.18.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": false,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
-<script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(function() {
-  initMenu('',true,false,'search.php','Recherche');
-  $(function() { init_search(); });
-});
-/* @license-end */
-</script>
-<div id="main-nav"></div>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Recherche" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
 <!-- window showing the filter options -->
-<div id="MSearchSelectWindow"
-     onmouseover="return searchBox.OnSearchSelectShow()"
-     onmouseout="return searchBox.OnSearchSelectHide()"
-     onkeydown="return searchBox.OnSearchSelectKey(event)">
+<div id="MSearchSelectWindow">
 </div>
 
 <!-- iframe showing the search results (closed by default) -->
@@ -70,9 +90,11 @@ $(function() {
 </div>
 
 </div><!-- top -->
+<div id="doc-content">
 <div class="header">
   <div class="summary">
-<a href="#func-members">Fonctions</a>  </div>
+<a href="#func-members">Fonctions</a> &#124;
+<a href="#var-members">Variables</a>  </div>
   <div class="headertitle"><div class="title">Référence du fichier dictionnaire.c</div></div>
 </div><!--header-->
 <div class="contents">
@@ -82,31 +104,31 @@ $(function() {
 <code>#include &lt;ctype.h&gt;</code><br />
 <code>#include &lt;assert.h&gt;</code><br />
 </div><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Fonctions</h2></td></tr>
-<tr class="memitem:abb3da851d23ac01a8b2291495edf9cee" id="r_abb3da851d23ac01a8b2291495edf9cee"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abb3da851d23ac01a8b2291495edf9cee">init_mot</a> (<a class="el" href="struct_mot.html">Mot</a> *mot)</td></tr>
+<tr class="memitem:abb3da851d23ac01a8b2291495edf9cee" id="r_abb3da851d23ac01a8b2291495edf9cee"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#abb3da851d23ac01a8b2291495edf9cee">init_mot</a> (<a class="el" href="struct_mot.html">Mot</a> *mot)</td></tr>
 <tr class="memdesc:abb3da851d23ac01a8b2291495edf9cee"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialise un mot.  <br /></td></tr>
-<tr class="separator:abb3da851d23ac01a8b2291495edf9cee"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a4564e7878b2eb46404b414d723e299e8" id="r_a4564e7878b2eb46404b414d723e299e8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4564e7878b2eb46404b414d723e299e8">ajouter_lettre</a> (<a class="el" href="struct_mot.html">Mot</a> *mot, char lettre)</td></tr>
+<tr class="memitem:a4564e7878b2eb46404b414d723e299e8" id="r_a4564e7878b2eb46404b414d723e299e8"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4564e7878b2eb46404b414d723e299e8">ajouter_lettre</a> (<a class="el" href="struct_mot.html">Mot</a> *mot, char lettre)</td></tr>
 <tr class="memdesc:a4564e7878b2eb46404b414d723e299e8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ajoute une lettre à un mot.  <br /></td></tr>
-<tr class="separator:a4564e7878b2eb46404b414d723e299e8"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a7054590c6493d26cfe18be8fecc7ad49" id="r_a7054590c6493d26cfe18be8fecc7ad49"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7054590c6493d26cfe18be8fecc7ad49">free_mot</a> (<a class="el" href="struct_mot.html">Mot</a> *mot)</td></tr>
+<tr class="memitem:a7054590c6493d26cfe18be8fecc7ad49" id="r_a7054590c6493d26cfe18be8fecc7ad49"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7054590c6493d26cfe18be8fecc7ad49">free_mot</a> (<a class="el" href="struct_mot.html">Mot</a> *mot)</td></tr>
 <tr class="memdesc:a7054590c6493d26cfe18be8fecc7ad49"><td class="mdescLeft">&#160;</td><td class="mdescRight">Supprime un mot et libère sa place mémoire.  <br /></td></tr>
-<tr class="separator:a7054590c6493d26cfe18be8fecc7ad49"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a6da9cf412be5c3ea3d11c173fdcfda62" id="r_a6da9cf412be5c3ea3d11c173fdcfda62"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6da9cf412be5c3ea3d11c173fdcfda62">mot_existe</a> (<a class="el" href="struct_mot.html">Mot</a> *mot)</td></tr>
+<tr class="memitem:a6da9cf412be5c3ea3d11c173fdcfda62" id="r_a6da9cf412be5c3ea3d11c173fdcfda62"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a6da9cf412be5c3ea3d11c173fdcfda62">mot_existe</a> (<a class="el" href="struct_mot.html">Mot</a> *mot)</td></tr>
 <tr class="memdesc:a6da9cf412be5c3ea3d11c173fdcfda62"><td class="mdescLeft">&#160;</td><td class="mdescRight">Vérifie si un mot existe dans le dictionnaire.  <br /></td></tr>
-<tr class="separator:a6da9cf412be5c3ea3d11c173fdcfda62"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac4792468c2cb0abaca0f8452a6ea646a" id="r_ac4792468c2cb0abaca0f8452a6ea646a"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac4792468c2cb0abaca0f8452a6ea646a">lettres_existent</a> (<a class="el" href="struct_mot.html">Mot</a> *mot, <a class="el" href="struct_mot.html">Mot</a> *lettres)</td></tr>
+<tr class="memitem:ac4792468c2cb0abaca0f8452a6ea646a" id="r_ac4792468c2cb0abaca0f8452a6ea646a"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#ac4792468c2cb0abaca0f8452a6ea646a">lettres_existent</a> (<a class="el" href="struct_mot.html">Mot</a> *mot, <a class="el" href="struct_mot.html">Mot</a> *lettres)</td></tr>
 <tr class="memdesc:ac4792468c2cb0abaca0f8452a6ea646a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Vérifie si une chaine de caractère est le début d'un mot.  <br /></td></tr>
-<tr class="separator:ac4792468c2cb0abaca0f8452a6ea646a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a434bd5cad02b518172e56087e4ec590c" id="r_a434bd5cad02b518172e56087e4ec590c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a434bd5cad02b518172e56087e4ec590c">saisir_mot</a> (<a class="el" href="struct_mot.html">Mot</a> *mot)</td></tr>
+<tr class="memitem:a434bd5cad02b518172e56087e4ec590c" id="r_a434bd5cad02b518172e56087e4ec590c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a434bd5cad02b518172e56087e4ec590c">saisir_mot</a> (<a class="el" href="struct_mot.html">Mot</a> *mot)</td></tr>
 <tr class="memdesc:a434bd5cad02b518172e56087e4ec590c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Laisse l'utilisateur saisir un mot.  <br /></td></tr>
-<tr class="separator:a434bd5cad02b518172e56087e4ec590c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ade4cab06ee6683c2c46a61c1ed8c5162" id="r_ade4cab06ee6683c2c46a61c1ed8c5162"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ade4cab06ee6683c2c46a61c1ed8c5162">test_dictionnaire</a> ()</td></tr>
+<tr class="memitem:adee558502cb726bfa118fb0053ec7e55" id="r_adee558502cb726bfa118fb0053ec7e55"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#adee558502cb726bfa118fb0053ec7e55">init_dictionnaire</a> (<a class="el" href="struct_dictionnaire.html">Dictionnaire</a> *dic)</td></tr>
+<tr class="memitem:a08504fa2c8ac9fdd9713b51a3af573d5" id="r_a08504fa2c8ac9fdd9713b51a3af573d5"><td class="memItemLeft">char *&#160;</td><td class="memItemRight"><a class="el" href="#a08504fa2c8ac9fdd9713b51a3af573d5">lettres_suivante</a> (char *mot)</td></tr>
+<tr class="memitem:a9b5e37308c192a31c7c08a42002b3df3" id="r_a9b5e37308c192a31c7c08a42002b3df3"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9b5e37308c192a31c7c08a42002b3df3">free_dictionnaire</a> (<a class="el" href="struct_dictionnaire.html">Dictionnaire</a> *dic)</td></tr>
+<tr class="memitem:ade4cab06ee6683c2c46a61c1ed8c5162" id="r_ade4cab06ee6683c2c46a61c1ed8c5162"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ade4cab06ee6683c2c46a61c1ed8c5162">test_dictionnaire</a> ()</td></tr>
 <tr class="memdesc:ade4cab06ee6683c2c46a61c1ed8c5162"><td class="mdescLeft">&#160;</td><td class="mdescRight">Teste le composant dictionnaire.  <br /></td></tr>
-<tr class="separator:ade4cab06ee6683c2c46a61c1ed8c5162"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+Variables</h2></td></tr>
+<tr class="memitem:ab37d22f3e4094e5d93f5ee617dab3177" id="r_ab37d22f3e4094e5d93f5ee617dab3177"><td class="memItemLeft">const char *const&#160;</td><td class="memItemRight"><a class="el" href="#ab37d22f3e4094e5d93f5ee617dab3177">CHEMIN_DICTIONNAIRE</a> = &quot;ods4.txt&quot;</td></tr>
 </table>
-<h2 class="groupheader">Documentation des fonctions</h2>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentation des fonctions</h2>
 <a id="a4564e7878b2eb46404b414d723e299e8" name="a4564e7878b2eb46404b414d723e299e8"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a4564e7878b2eb46404b414d723e299e8">&#9670;&#160;</a></span>ajouter_lettre()</h2>
 
@@ -116,7 +138,7 @@ Fonctions</h2></td></tr>
         <tr>
           <td class="memname">void ajouter_lettre </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="struct_mot.html">Mot</a> *</td>          <td class="paramname"><span class="paramname"><em>mot</em>, </span></td>
+          <td class="paramtype"><a class="el" href="struct_mot.html">Mot</a> *</td>          <td class="paramname"><span class="paramname"><em>mot</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -134,6 +156,23 @@ Fonctions</h2></td></tr>
   </table>
   </dd>
 </dl>
+
+</div>
+</div>
+<a id="a9b5e37308c192a31c7c08a42002b3df3" name="a9b5e37308c192a31c7c08a42002b3df3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9b5e37308c192a31c7c08a42002b3df3">&#9670;&#160;</a></span>free_dictionnaire()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void free_dictionnaire </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_dictionnaire.html">Dictionnaire</a> *</td>          <td class="paramname"><span class="paramname"><em>dic</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
 
 </div>
 </div>
@@ -160,6 +199,23 @@ Fonctions</h2></td></tr>
   </dd>
 </dl>
 <dl class="section see"><dt>Voir également</dt><dd><a class="el" href="dictionnaire_8h.html#abb3da851d23ac01a8b2291495edf9cee" title="Initialise un mot.">init_mot(Mot* mot)</a> </dd></dl>
+
+</div>
+</div>
+<a id="adee558502cb726bfa118fb0053ec7e55" name="adee558502cb726bfa118fb0053ec7e55"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adee558502cb726bfa118fb0053ec7e55">&#9670;&#160;</a></span>init_dictionnaire()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void init_dictionnaire </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_dictionnaire.html">Dictionnaire</a> *</td>          <td class="paramname"><span class="paramname"><em>dic</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
 
 </div>
 </div>
@@ -197,7 +253,7 @@ Fonctions</h2></td></tr>
         <tr>
           <td class="memname">int lettres_existent </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="struct_mot.html">Mot</a> *</td>          <td class="paramname"><span class="paramname"><em>mot</em>, </span></td>
+          <td class="paramtype"><a class="el" href="struct_mot.html">Mot</a> *</td>          <td class="paramname"><span class="paramname"><em>mot</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -216,6 +272,23 @@ Fonctions</h2></td></tr>
   </dd>
 </dl>
 <dl class="section return"><dt>Renvoie</dt><dd>Booléen indiquant si les lettres existent dans le dictionnaire </dd></dl>
+
+</div>
+</div>
+<a id="a08504fa2c8ac9fdd9713b51a3af573d5" name="a08504fa2c8ac9fdd9713b51a3af573d5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a08504fa2c8ac9fdd9713b51a3af573d5">&#9670;&#160;</a></span>lettres_suivante()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">char * lettres_suivante </td>
+          <td>(</td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>mot</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
 
 </div>
 </div>
@@ -279,7 +352,7 @@ Fonctions</h2></td></tr>
         <tr>
           <td class="memname">void test_dictionnaire </td>
           <td>(</td>
-          <td class="paramname"><span class="paramname"></span></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -289,10 +362,26 @@ Fonctions</h2></td></tr>
 
 </div>
 </div>
+<a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">Documentation des variables</h2>
+<a id="ab37d22f3e4094e5d93f5ee617dab3177" name="ab37d22f3e4094e5d93f5ee617dab3177"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab37d22f3e4094e5d93f5ee617dab3177">&#9670;&#160;</a></span>CHEMIN_DICTIONNAIRE</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const char* const CHEMIN_DICTIONNAIRE = &quot;ods4.txt&quot;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Généré par&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.10.0
+Généré par&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
 </small></address>
+</div><!-- doc-content -->
 </body>
 </html>

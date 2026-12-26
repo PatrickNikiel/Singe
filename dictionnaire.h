@@ -1,3 +1,9 @@
+/**
+ * @file dictionnaire.h
+ * @brief Composant dictionnaire, mot et probabilites
+*/
+
+
 #pragma once
 extern const char* const CHEMIN_DICTIONNAIRE;
 
@@ -7,16 +13,22 @@ extern const char* const CHEMIN_DICTIONNAIRE;
 
 enum{MAX_LETTRES=26};
 
+/**
+ * @brief Represente le nombre de fois qu'une lettre suive une autre
+*/
 typedef struct {
-	char precedent;
-	char prochain;
-	int occurences;
+	char precedent; ///< Lettre precedente
+	char prochain; ///< Lettre suivant la precedente
+	int occurences; ///< Le nombre de fois
 } Probabilite;
 
+/**
+ * @brief Contient les statistiques du dictionnaire
+*/
 typedef struct {
-	Probabilite* probas;
-	int totalProbas;
-	int longueurMax;
+	Probabilite* probas; ///< Probabilites du dictionnaire
+	int totalProbas; ///< Nombre de probabilite
+	int longueurMax; ///< Taille du mot le plus grand
 } Dictionnaire;
 
 typedef struct {

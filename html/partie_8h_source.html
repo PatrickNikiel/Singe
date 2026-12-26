@@ -3,12 +3,11 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.10.0"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>Quart de Singe:  Fichier source de partie.h</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="jquery.js"></script>
-<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
@@ -31,34 +30,51 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Généré par Doxygen 1.10.0 -->
+<!-- Généré par Doxygen 1.18.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": false,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
-<script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(function() {
-  initMenu('',true,false,'search.php','Recherche');
-  $(function() { init_search(); });
-});
-/* @license-end */
-</script>
-<div id="main-nav"></div>
-<script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(function() { codefold.init(0); });
-/* @license-end */
-</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Recherche" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
 </div><!-- top -->
+<div id="doc-content">
 <!-- window showing the filter options -->
-<div id="MSearchSelectWindow"
-     onmouseover="return searchBox.OnSearchSelectShow()"
-     onmouseout="return searchBox.OnSearchSelectHide()"
-     onkeydown="return searchBox.OnSearchSelectKey(event)">
+<div id="MSearchSelectWindow">
 </div>
 
 <!-- iframe showing the search results (closed by default) -->
@@ -79,52 +95,51 @@ $(function() { codefold.init(0); });
   <div class="headertitle"><div class="title">partie.h</div></div>
 </div><!--header-->
 <div class="contents">
-<a href="partie_8h.html">Aller à la documentation de ce fichier.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
-<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
-<div class="line"><a id="l00003" name="l00003"></a><span class="lineno"><a class="line" href="partie_8h.html#ad2ad7f032ff7045e5e7b512a42878654">    3</a></span><span class="keyword">typedef</span> <span class="keyword">struct </span><a class="code hl_struct" href="struct_joueur.html">Joueur</a> <a class="code hl_struct" href="struct_joueur.html">Joueur</a>;</div>
-<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span> </div>
-<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="comment">//Etats de la partie</span></div>
-<div class="line"><a id="l00006" name="l00006"></a><span class="lineno"><a class="line" href="partie_8h.html#a34a7bea788bdb500fa58533f14e2794d">    6</a></span><span class="keyword">enum</span> <a class="code hl_enumeration" href="partie_8h.html#a34a7bea788bdb500fa58533f14e2794d">Etats</a> { <a class="code hl_enumvalue" href="partie_8h.html#a34a7bea788bdb500fa58533f14e2794da26cd4038ccf98b99b2bfbbb7c62ce442">PARTIE_ON</a> = 1, <a class="code hl_enumvalue" href="partie_8h.html#a34a7bea788bdb500fa58533f14e2794da19cacff9a65fa5d67338227fde5c3418">PARTIE_OFF</a> = 0 };</div>
+<a href="partie_8h.html">Aller à la documentation de ce fichier.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#pragma once</span></div>
 <div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span> </div>
-<div class="foldopen" id="foldopen00008" data-start="{" data-end="};">
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno"><a class="line" href="struct_partie.html">    8</a></span><span class="keyword">typedef</span> <span class="keyword">struct </span><a class="code hl_struct" href="struct_partie.html">Partie</a> {</div>
-<div class="line"><a id="l00009" name="l00009"></a><span class="lineno"><a class="line" href="struct_partie.html#a4d2bd4e7cefe0783b49a35fddd6dac84">    9</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="struct_partie.html#a4d2bd4e7cefe0783b49a35fddd6dac84">state</a>;</div>
-<div class="line"><a id="l00010" name="l00010"></a><span class="lineno"><a class="line" href="struct_partie.html#a25f40c6d7e40a4dfd6a415d75c3346c2">   10</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="struct_partie.html#a25f40c6d7e40a4dfd6a415d75c3346c2">tour</a>;</div>
-<div class="line"><a id="l00011" name="l00011"></a><span class="lineno"><a class="line" href="struct_partie.html#a3891cb52829c5be5f199edfc628ad11a">   11</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="struct_partie.html#a3891cb52829c5be5f199edfc628ad11a">nbJoueurs</a>;</div>
-<div class="line"><a id="l00012" name="l00012"></a><span class="lineno"><a class="line" href="struct_partie.html#a201ef0b12b8f0a3a54075bbbfc8a0dbb">   12</a></span>    <a class="code hl_struct" href="struct_joueur.html">Joueur</a>** <a class="code hl_variable" href="struct_partie.html#a201ef0b12b8f0a3a54075bbbfc8a0dbb">joueurs</a>;</div>
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno"><a class="line" href="struct_partie.html#af6aa64af85238943b1f3f875bc181915">   13</a></span>    <span class="keywordtype">char</span>* <a class="code hl_variable" href="struct_partie.html#af6aa64af85238943b1f3f875bc181915">ordre</a>;</div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="partie_8h.html#a7ea5c1778f2c5b82bf15dd0c85eefdec">   14</a></span>} <a class="code hl_typedef" href="partie_8h.html#a7ea5c1778f2c5b82bf15dd0c85eefdec">Partie</a>;</div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &quot;<a class="code" href="dictionnaire_8h.html">dictionnaire.h</a>&quot;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="keyword">typedef</span> <span class="keyword">struct </span><a class="code hl_struct" href="struct_joueur.html">Joueur</a> <a class="code hl_struct" href="struct_joueur.html">Joueur</a>;</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="partie_8h.html#a34a7bea788bdb500fa58533f14e2794d">   14</a></span><span class="keyword">enum</span> <a class="code hl_enumeration" href="partie_8h.html#a34a7bea788bdb500fa58533f14e2794d">Etats</a> { PARTIE_ON = 1, PARTIE_OFF = 0 };</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span></div>
+<div class="foldopen" id="foldopen00019" data-start="{" data-end="};">
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="struct_partie.html">   19</a></span><span class="keyword">typedef</span> <span class="keyword">struct </span><a class="code hl_struct" href="struct_partie.html">Partie</a> {</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="struct_partie.html#a4d2bd4e7cefe0783b49a35fddd6dac84">   20</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="struct_partie.html#a4d2bd4e7cefe0783b49a35fddd6dac84">state</a>; </div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="struct_partie.html#a25f40c6d7e40a4dfd6a415d75c3346c2">   21</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="struct_partie.html#a25f40c6d7e40a4dfd6a415d75c3346c2">tour</a>; </div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="struct_partie.html#a3891cb52829c5be5f199edfc628ad11a">   22</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="struct_partie.html#a3891cb52829c5be5f199edfc628ad11a">nbJoueurs</a>; </div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="struct_partie.html#a201ef0b12b8f0a3a54075bbbfc8a0dbb">   23</a></span>    <a class="code hl_struct" href="struct_joueur.html">Joueur</a>** <a class="code hl_variable" href="struct_partie.html#a201ef0b12b8f0a3a54075bbbfc8a0dbb">joueurs</a>; </div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="struct_partie.html#af6aa64af85238943b1f3f875bc181915">   24</a></span>    <span class="keywordtype">char</span>* <a class="code hl_variable" href="struct_partie.html#af6aa64af85238943b1f3f875bc181915">ordre</a>; </div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="struct_partie.html#a86385806c211bdac1a827617463b422d">   25</a></span>    <a class="code hl_struct" href="struct_dictionnaire.html">Dictionnaire</a>* <a class="code hl_variable" href="struct_partie.html#a86385806c211bdac1a827617463b422d">dic</a>; </div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="partie_8h.html#a7ea5c1778f2c5b82bf15dd0c85eefdec">   26</a></span>} <a class="code hl_struct" href="struct_partie.html">Partie</a>;</div>
 </div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span> </div>
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="keywordtype">void</span> <a class="code hl_function" href="partie_8h.html#ad84f214fd25b2b8329270ba2f0af299b">init_partie</a>(<a class="code hl_struct" href="struct_partie.html">Partie</a>* partie, <span class="keywordtype">char</span>* ordre);</div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span> </div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="keywordtype">void</span> <a class="code hl_function" href="partie_8h.html#a39ed07e32e6d742596c3bc3722574e77">prochain_tour</a>(<a class="code hl_struct" href="struct_partie.html">Partie</a>* partie);</div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span> </div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="keywordtype">void</span> <a class="code hl_function" href="partie_8h.html#a9932d428910aea9c2d1b0d1351693723">free_partie</a>(<a class="code hl_struct" href="struct_partie.html">Partie</a>* partie);</div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span> </div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span><span class="keywordtype">void</span> <a class="code hl_function" href="partie_8h.html#a263d438aab12ff10afef230684ad8295">fin_de_la_manche</a>(<a class="code hl_struct" href="struct_partie.html">Partie</a>* partie, <a class="code hl_struct" href="struct_joueur.html">Joueur</a>* joueur);</div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span> </div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="keywordtype">void</span> <a class="code hl_function" href="partie_8h.html#aa4ef404e52e7eee49643f718758f2429">test_partie</a>();</div>
-<div class="ttc" id="apartie_8h_html_a263d438aab12ff10afef230684ad8295"><div class="ttname"><a href="partie_8h.html#a263d438aab12ff10afef230684ad8295">fin_de_la_manche</a></div><div class="ttdeci">void fin_de_la_manche(Partie *partie, Joueur *joueur)</div><div class="ttdoc">Termine la manche.</div><div class="ttdef"><b>Definition</b> partie.c:35</div></div>
-<div class="ttc" id="apartie_8h_html_a34a7bea788bdb500fa58533f14e2794d"><div class="ttname"><a href="partie_8h.html#a34a7bea788bdb500fa58533f14e2794d">Etats</a></div><div class="ttdeci">Etats</div><div class="ttdef"><b>Definition</b> partie.h:6</div></div>
-<div class="ttc" id="apartie_8h_html_a34a7bea788bdb500fa58533f14e2794da19cacff9a65fa5d67338227fde5c3418"><div class="ttname"><a href="partie_8h.html#a34a7bea788bdb500fa58533f14e2794da19cacff9a65fa5d67338227fde5c3418">PARTIE_OFF</a></div><div class="ttdeci">@ PARTIE_OFF</div><div class="ttdef"><b>Definition</b> partie.h:6</div></div>
-<div class="ttc" id="apartie_8h_html_a34a7bea788bdb500fa58533f14e2794da26cd4038ccf98b99b2bfbbb7c62ce442"><div class="ttname"><a href="partie_8h.html#a34a7bea788bdb500fa58533f14e2794da26cd4038ccf98b99b2bfbbb7c62ce442">PARTIE_ON</a></div><div class="ttdeci">@ PARTIE_ON</div><div class="ttdef"><b>Definition</b> partie.h:6</div></div>
-<div class="ttc" id="apartie_8h_html_a39ed07e32e6d742596c3bc3722574e77"><div class="ttname"><a href="partie_8h.html#a39ed07e32e6d742596c3bc3722574e77">prochain_tour</a></div><div class="ttdeci">void prochain_tour(Partie *partie)</div><div class="ttdoc">Avance d'un tour la partie, donne la main au prochain joueur/robot.</div><div class="ttdef"><b>Definition</b> partie.c:20</div></div>
-<div class="ttc" id="apartie_8h_html_a7ea5c1778f2c5b82bf15dd0c85eefdec"><div class="ttname"><a href="partie_8h.html#a7ea5c1778f2c5b82bf15dd0c85eefdec">Partie</a></div><div class="ttdeci">struct Partie Partie</div></div>
-<div class="ttc" id="apartie_8h_html_a9932d428910aea9c2d1b0d1351693723"><div class="ttname"><a href="partie_8h.html#a9932d428910aea9c2d1b0d1351693723">free_partie</a></div><div class="ttdeci">void free_partie(Partie *partie)</div><div class="ttdoc">Supprime la partie et libère sa place mémoire.</div><div class="ttdef"><b>Definition</b> partie.c:27</div></div>
-<div class="ttc" id="apartie_8h_html_aa4ef404e52e7eee49643f718758f2429"><div class="ttname"><a href="partie_8h.html#aa4ef404e52e7eee49643f718758f2429">test_partie</a></div><div class="ttdeci">void test_partie()</div><div class="ttdoc">Test les fonctions du composant Partie.</div><div class="ttdef"><b>Definition</b> partie.c:58</div></div>
-<div class="ttc" id="apartie_8h_html_ad84f214fd25b2b8329270ba2f0af299b"><div class="ttname"><a href="partie_8h.html#ad84f214fd25b2b8329270ba2f0af299b">init_partie</a></div><div class="ttdeci">void init_partie(Partie *partie, char *ordre)</div><div class="ttdoc">Commence la partie.</div><div class="ttdef"><b>Definition</b> partie.c:8</div></div>
-<div class="ttc" id="astruct_joueur_html"><div class="ttname"><a href="struct_joueur.html">Joueur</a></div><div class="ttdef"><b>Definition</b> joueur.h:6</div></div>
-<div class="ttc" id="astruct_partie_html"><div class="ttname"><a href="struct_partie.html">Partie</a></div><div class="ttdef"><b>Definition</b> partie.h:8</div></div>
-<div class="ttc" id="astruct_partie_html_a201ef0b12b8f0a3a54075bbbfc8a0dbb"><div class="ttname"><a href="struct_partie.html#a201ef0b12b8f0a3a54075bbbfc8a0dbb">Partie::joueurs</a></div><div class="ttdeci">Joueur ** joueurs</div><div class="ttdef"><b>Definition</b> partie.h:12</div></div>
-<div class="ttc" id="astruct_partie_html_a25f40c6d7e40a4dfd6a415d75c3346c2"><div class="ttname"><a href="struct_partie.html#a25f40c6d7e40a4dfd6a415d75c3346c2">Partie::tour</a></div><div class="ttdeci">int tour</div><div class="ttdef"><b>Definition</b> partie.h:10</div></div>
-<div class="ttc" id="astruct_partie_html_a3891cb52829c5be5f199edfc628ad11a"><div class="ttname"><a href="struct_partie.html#a3891cb52829c5be5f199edfc628ad11a">Partie::nbJoueurs</a></div><div class="ttdeci">int nbJoueurs</div><div class="ttdef"><b>Definition</b> partie.h:11</div></div>
-<div class="ttc" id="astruct_partie_html_a4d2bd4e7cefe0783b49a35fddd6dac84"><div class="ttname"><a href="struct_partie.html#a4d2bd4e7cefe0783b49a35fddd6dac84">Partie::state</a></div><div class="ttdeci">int state</div><div class="ttdef"><b>Definition</b> partie.h:9</div></div>
-<div class="ttc" id="astruct_partie_html_af6aa64af85238943b1f3f875bc181915"><div class="ttname"><a href="struct_partie.html#af6aa64af85238943b1f3f875bc181915">Partie::ordre</a></div><div class="ttdeci">char * ordre</div><div class="ttdef"><b>Definition</b> partie.h:13</div></div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span></div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="keywordtype">void</span> init_partie(<a class="code hl_struct" href="struct_partie.html">Partie</a>* partie, <span class="keywordtype">char</span>* ordre, <a class="code hl_struct" href="struct_dictionnaire.html">Dictionnaire</a>* dic);</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span></div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span><span class="keywordtype">void</span> prochain_tour(<a class="code hl_struct" href="struct_partie.html">Partie</a>* partie, <span class="keyword">const</span> <span class="keywordtype">char</span> action_forcee);</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span></div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="keywordtype">void</span> free_partie(<a class="code hl_struct" href="struct_partie.html">Partie</a>* partie);</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span></div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span><span class="keywordtype">void</span> fin_de_la_manche(<a class="code hl_struct" href="struct_partie.html">Partie</a>* partie, <a class="code hl_struct" href="struct_joueur.html">Joueur</a>* joueur);</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span></div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span><span class="keywordtype">void</span> test_partie();</div>
+<div class="ttc" id="adictionnaire_8h_html"><div class="ttname"><a href="dictionnaire_8h.html">dictionnaire.h</a></div><div class="ttdoc">Composant dictionnaire, mot et probabilites.</div></div>
+<div class="ttc" id="apartie_8h_html_a34a7bea788bdb500fa58533f14e2794d"><div class="ttname"><a href="partie_8h.html#a34a7bea788bdb500fa58533f14e2794d">Etats</a></div><div class="ttdeci">Etats</div><div class="ttdoc">Etats de la partie.</div><div class="ttdef"><b>Définition</b> partie.h:14</div></div>
+<div class="ttc" id="astruct_dictionnaire_html"><div class="ttname"><a href="struct_dictionnaire.html">Dictionnaire</a></div><div class="ttdoc">Contient les statistiques du dictionnaire.</div><div class="ttdef"><b>Définition</b> dictionnaire.h:28</div></div>
+<div class="ttc" id="astruct_joueur_html"><div class="ttname"><a href="struct_joueur.html">Joueur</a></div><div class="ttdoc">Représente un joueur.</div><div class="ttdef"><b>Définition</b> joueur.h:15</div></div>
+<div class="ttc" id="astruct_partie_html"><div class="ttname"><a href="struct_partie.html">Partie</a></div><div class="ttdoc">Partie en cours.</div><div class="ttdef"><b>Définition</b> partie.h:19</div></div>
+<div class="ttc" id="astruct_partie_html_a201ef0b12b8f0a3a54075bbbfc8a0dbb"><div class="ttname"><a href="struct_partie.html#a201ef0b12b8f0a3a54075bbbfc8a0dbb">Partie::joueurs</a></div><div class="ttdeci">Joueur ** joueurs</div><div class="ttdoc">Liste de joueurs.</div><div class="ttdef"><b>Définition</b> partie.h:23</div></div>
+<div class="ttc" id="astruct_partie_html_a25f40c6d7e40a4dfd6a415d75c3346c2"><div class="ttname"><a href="struct_partie.html#a25f40c6d7e40a4dfd6a415d75c3346c2">Partie::tour</a></div><div class="ttdeci">int tour</div><div class="ttdoc">N° du tour de la partie.</div><div class="ttdef"><b>Définition</b> partie.h:21</div></div>
+<div class="ttc" id="astruct_partie_html_a3891cb52829c5be5f199edfc628ad11a"><div class="ttname"><a href="struct_partie.html#a3891cb52829c5be5f199edfc628ad11a">Partie::nbJoueurs</a></div><div class="ttdeci">int nbJoueurs</div><div class="ttdoc">Nombre de joueurs dans la partie.</div><div class="ttdef"><b>Définition</b> partie.h:22</div></div>
+<div class="ttc" id="astruct_partie_html_a4d2bd4e7cefe0783b49a35fddd6dac84"><div class="ttname"><a href="struct_partie.html#a4d2bd4e7cefe0783b49a35fddd6dac84">Partie::state</a></div><div class="ttdeci">int state</div><div class="ttdoc">Etat dans lequel est la partie.</div><div class="ttdef"><b>Définition</b> partie.h:20</div></div>
+<div class="ttc" id="astruct_partie_html_a86385806c211bdac1a827617463b422d"><div class="ttname"><a href="struct_partie.html#a86385806c211bdac1a827617463b422d">Partie::dic</a></div><div class="ttdeci">Dictionnaire * dic</div><div class="ttdoc">Dictionnaire de la partie.</div><div class="ttdef"><b>Définition</b> partie.h:25</div></div>
+<div class="ttc" id="astruct_partie_html_af6aa64af85238943b1f3f875bc181915"><div class="ttname"><a href="struct_partie.html#af6aa64af85238943b1f3f875bc181915">Partie::ordre</a></div><div class="ttdeci">char * ordre</div><div class="ttdoc">Ordre des joueurs.</div><div class="ttdef"><b>Définition</b> partie.h:24</div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Généré par&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.10.0
+Généré par&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
 </small></address>
+</div><!-- doc-content -->
 </body>
 </html>

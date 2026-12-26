@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['mot_0',['mot',['../struct_joueur.html#adae54cbddbb9393125cc1c2b412b745e',1,'Joueur']]]
+  ['longueurmax_0',['longueurMax',['../struct_dictionnaire.html#a66ba92aa2c7ededc1c248ce20eec3ede',1,'Dictionnaire']]]
 ];

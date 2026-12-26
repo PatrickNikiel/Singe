@@ -1,25 +1,35 @@
+/**
+ * @file partie.h
+ * @brief Composant partie
+*/
+
 #pragma once
 
 #include "dictionnaire.h"
 typedef struct Joueur Joueur;
 
-//Etats de la partie
+/**
+ * @brief Etats de la partie
+*/
 enum Etats { PARTIE_ON = 1, PARTIE_OFF = 0 };
 
+/**
+ * @brief Partie en cours
+*/
 typedef struct Partie {
-	int state;
-	int tour;
-	int nbJoueurs;
-	Joueur** joueurs;
-	char* ordre;
-	Dictionnaire* dic;
+	int state; ///< Etat dans lequel est la partie
+	int tour; ///< N° du tour de la partie
+	int nbJoueurs; ///< Nombre de joueurs dans la partie
+	Joueur** joueurs; ///< Liste de joueurs
+	char* ordre; ///< Ordre des joueurs
+	Dictionnaire* dic; ///< Dictionnaire de la partie
 } Partie;
 
 /**
  * @brief Commence la partie
  * @param[in,out] partie Partie dans laquelle se passe le jeu
  * @param[in] ordre Ordre des joueurs et des robots dans lequels ils vont jouer
- * @param[in] ordre Dictionnaire utilisée pour le lancement de la partie
+ * @param[in] dic Dictionnaire utilisée pour le lancement de la partie
  */
 void init_partie(Partie* partie, char* ordre, Dictionnaire* dic);
 
@@ -29,9 +39,10 @@ void init_partie(Partie* partie, char* ordre, Dictionnaire* dic);
  * @param[in] action_forcee Execute l'action a la place du prochain joueur si elle n'est pas egale a un espace
  */
 void prochain_tour(Partie* partie, const char action_forcee);
+
 /**
  * @brief Supprime la partie et libère sa place mémoire
- * @param[out] mot Partie à supprimer
+ * @param[out] partie Partie à supprimer
  * @sa init_partie(Partie* partie)
  */
 void free_partie(Partie* partie);

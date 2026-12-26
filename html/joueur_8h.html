@@ -3,12 +3,11 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.10.0"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>Quart de Singe: Référence du fichier joueur.h</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="jquery.js"></script>
-<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
@@ -31,28 +30,49 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Généré par Doxygen 1.10.0 -->
+<!-- Généré par Doxygen 1.18.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": false,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
-<script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(function() {
-  initMenu('',true,false,'search.php','Recherche');
-  $(function() { init_search(); });
-});
-/* @license-end */
-</script>
-<div id="main-nav"></div>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Recherche" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
 <!-- window showing the filter options -->
-<div id="MSearchSelectWindow"
-     onmouseover="return searchBox.OnSearchSelectShow()"
-     onmouseout="return searchBox.OnSearchSelectHide()"
-     onkeydown="return searchBox.OnSearchSelectKey(event)">
+<div id="MSearchSelectWindow">
 </div>
 
 <!-- iframe showing the search results (closed by default) -->
@@ -70,6 +90,7 @@ $(function() {
 </div>
 
 </div><!-- top -->
+<div id="doc-content">
 <div class="header">
   <div class="summary">
 <a href="#nested-classes">Classes</a> &#124;
@@ -78,67 +99,42 @@ $(function() {
   <div class="headertitle"><div class="title">Référence du fichier joueur.h</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Composant joueur.  
+<a href="#details">Plus de détails...</a></p>
 <div class="textblock"><code>#include &quot;<a class="el" href="dictionnaire_8h_source.html">dictionnaire.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="robot_8h_source.html">robot.h</a>&quot;</code><br />
 </div>
 <p><a href="joueur_8h_source.html">Aller au code source de ce fichier.</a></p>
 <table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_joueur.html">Joueur</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:Joueur" id="r_Joueur"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_joueur.html">Joueur</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Représente un joueur.  <a href="struct_joueur.html#details">Plus de détails...</a><br /></td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="typedef-members" name="typedef-members"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
 Définitions de type</h2></td></tr>
-<tr class="memitem:a7ea5c1778f2c5b82bf15dd0c85eefdec" id="r_a7ea5c1778f2c5b82bf15dd0c85eefdec"><td class="memItemLeft" align="right" valign="top">typedef struct Partie&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7ea5c1778f2c5b82bf15dd0c85eefdec">Partie</a></td></tr>
-<tr class="separator:a7ea5c1778f2c5b82bf15dd0c85eefdec"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad2ad7f032ff7045e5e7b512a42878654" id="r_ad2ad7f032ff7045e5e7b512a42878654"><td class="memItemLeft" align="right" valign="top">typedef struct Joueur&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad2ad7f032ff7045e5e7b512a42878654">Joueur</a></td></tr>
-<tr class="separator:ad2ad7f032ff7045e5e7b512a42878654"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7ea5c1778f2c5b82bf15dd0c85eefdec" id="r_a7ea5c1778f2c5b82bf15dd0c85eefdec"><td class="memItemLeft"><a id="a7ea5c1778f2c5b82bf15dd0c85eefdec" name="a7ea5c1778f2c5b82bf15dd0c85eefdec"></a>
+typedef struct Partie&#160;</td><td class="memItemRight"><b>Partie</b></td></tr>
+<tr class="memitem:ad2ad7f032ff7045e5e7b512a42878654" id="r_ad2ad7f032ff7045e5e7b512a42878654"><td class="memItemLeft"><a id="ad2ad7f032ff7045e5e7b512a42878654" name="ad2ad7f032ff7045e5e7b512a42878654"></a>
+typedef struct Joueur&#160;</td><td class="memItemRight"><b>Joueur</b></td></tr>
+<tr class="memdesc:ad2ad7f032ff7045e5e7b512a42878654"><td class="mdescLeft">&#160;</td><td class="mdescRight">Représente un joueur. <br /></td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Fonctions</h2></td></tr>
-<tr class="memitem:a4dcc58f1519f4cd9e1c35c8695ed13b8" id="r_a4dcc58f1519f4cd9e1c35c8695ed13b8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4dcc58f1519f4cd9e1c35c8695ed13b8">init_joueur</a> (<a class="el" href="struct_joueur.html">Joueur</a> *joueur, int est_humain, int numero)</td></tr>
+<tr class="memitem:a4dcc58f1519f4cd9e1c35c8695ed13b8" id="r_a4dcc58f1519f4cd9e1c35c8695ed13b8"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4dcc58f1519f4cd9e1c35c8695ed13b8">init_joueur</a> (<a class="el" href="struct_joueur.html">Joueur</a> *joueur, int est_humain, int numero)</td></tr>
 <tr class="memdesc:a4dcc58f1519f4cd9e1c35c8695ed13b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Créer une structure joueur.  <br /></td></tr>
-<tr class="separator:a4dcc58f1519f4cd9e1c35c8695ed13b8"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a2c1fe0fafcc519ecb7eff3487b59e48b" id="r_a2c1fe0fafcc519ecb7eff3487b59e48b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2c1fe0fafcc519ecb7eff3487b59e48b">joue</a> (<a class="el" href="struct_joueur.html">Joueur</a> *joueur, <a class="el" href="struct_partie.html">Partie</a> *partie)</td></tr>
-<tr class="memdesc:a2c1fe0fafcc519ecb7eff3487b59e48b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Permet au joueur actuel de choisir une action.  <br /></td></tr>
-<tr class="separator:a2c1fe0fafcc519ecb7eff3487b59e48b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a862a983f3a73a18bb9989f084965bb83" id="r_a862a983f3a73a18bb9989f084965bb83"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a862a983f3a73a18bb9989f084965bb83">free_joueur</a> (<a class="el" href="struct_joueur.html">Joueur</a> *joueur)</td></tr>
+<tr class="memitem:accc8cda6b6bd67db323d0827b33b0f05" id="r_accc8cda6b6bd67db323d0827b33b0f05"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#accc8cda6b6bd67db323d0827b33b0f05">joue</a> (<a class="el" href="struct_joueur.html">Joueur</a> *joueur, <a class="el" href="struct_partie.html">Partie</a> *partie, char action_forcee)</td></tr>
+<tr class="memdesc:accc8cda6b6bd67db323d0827b33b0f05"><td class="mdescLeft">&#160;</td><td class="mdescRight">Permet au joueur actuel de choisir une action.  <br /></td></tr>
+<tr class="memitem:a862a983f3a73a18bb9989f084965bb83" id="r_a862a983f3a73a18bb9989f084965bb83"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a862a983f3a73a18bb9989f084965bb83">free_joueur</a> (<a class="el" href="struct_joueur.html">Joueur</a> *joueur)</td></tr>
 <tr class="memdesc:a862a983f3a73a18bb9989f084965bb83"><td class="mdescLeft">&#160;</td><td class="mdescRight">Supprime une structure joueur.  <br /></td></tr>
-<tr class="separator:a862a983f3a73a18bb9989f084965bb83"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a054e09ca89334b8308bc90d9caf81992" id="r_a054e09ca89334b8308bc90d9caf81992"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a054e09ca89334b8308bc90d9caf81992">test_joueur</a> ()</td></tr>
-<tr class="memdesc:a054e09ca89334b8308bc90d9caf81992"><td class="mdescLeft">&#160;</td><td class="mdescRight">Teste le composant <a class="el" href="struct_joueur.html">Joueur</a>.  <br /></td></tr>
-<tr class="separator:a054e09ca89334b8308bc90d9caf81992"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a054e09ca89334b8308bc90d9caf81992" id="r_a054e09ca89334b8308bc90d9caf81992"><td class="memItemLeft"><a id="a054e09ca89334b8308bc90d9caf81992" name="a054e09ca89334b8308bc90d9caf81992"></a>
+void&#160;</td><td class="memItemRight"><b>test_joueur</b> ()</td></tr>
+<tr class="memdesc:a054e09ca89334b8308bc90d9caf81992"><td class="mdescLeft">&#160;</td><td class="mdescRight">Teste le composant <a class="el" href="struct_joueur.html" title="Représente un joueur.">Joueur</a>. <br /></td></tr>
 </table>
-<h2 class="groupheader">Documentation des définitions de type</h2>
-<a id="ad2ad7f032ff7045e5e7b512a42878654" name="ad2ad7f032ff7045e5e7b512a42878654"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad2ad7f032ff7045e5e7b512a42878654">&#9670;&#160;</a></span>Joueur</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">typedef struct Joueur Joueur</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a7ea5c1778f2c5b82bf15dd0c85eefdec" name="a7ea5c1778f2c5b82bf15dd0c85eefdec"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7ea5c1778f2c5b82bf15dd0c85eefdec">&#9670;&#160;</a></span>Partie</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">typedef struct Partie Partie</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<h2 class="groupheader">Documentation des fonctions</h2>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Description détaillée</h2>
+<div class="textblock"><p>Composant joueur. </p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentation des fonctions</h2>
 <a id="a862a983f3a73a18bb9989f084965bb83" name="a862a983f3a73a18bb9989f084965bb83"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a862a983f3a73a18bb9989f084965bb83">&#9670;&#160;</a></span>free_joueur()</h2>
 
@@ -157,7 +153,7 @@ Fonctions</h2></td></tr>
 <p>Supprime une structure joueur. </p>
 <dl class="params"><dt>Paramètres</dt><dd>
   <table class="params">
-    <tr><td class="paramdir">[in,out]</td><td class="paramname">joueur</td><td><a class="el" href="struct_joueur.html">Joueur</a> qui sera supprimer </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">joueur</td><td><a class="el" href="struct_joueur.html" title="Représente un joueur.">Joueur</a> qui sera supprimer </td></tr>
   </table>
   </dd>
 </dl>
@@ -173,12 +169,12 @@ Fonctions</h2></td></tr>
         <tr>
           <td class="memname">void init_joueur </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="struct_joueur.html">Joueur</a> *</td>          <td class="paramname"><span class="paramname"><em>joueur</em>, </span></td>
+          <td class="paramtype"><a class="el" href="struct_joueur.html">Joueur</a> *</td>          <td class="paramname"><span class="paramname"><em>joueur</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>est_humain</em>, </span></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>est_humain</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -191,7 +187,7 @@ Fonctions</h2></td></tr>
 <p>Créer une structure joueur. </p>
 <dl class="params"><dt>Paramètres</dt><dd>
   <table class="params">
-    <tr><td class="paramdir">[in,out]</td><td class="paramname">joueur</td><td>Structure <a class="el" href="struct_joueur.html">Joueur</a> definie plus tôt </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">joueur</td><td>Structure <a class="el" href="struct_joueur.html" title="Représente un joueur.">Joueur</a> definie plus tôt </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">est_humain</td><td>Si est égal à 1, humain, si non c'est un robot </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">numero</td><td>Position dans l'ordre des tour </td></tr>
   </table>
@@ -201,8 +197,8 @@ Fonctions</h2></td></tr>
 
 </div>
 </div>
-<a id="a2c1fe0fafcc519ecb7eff3487b59e48b" name="a2c1fe0fafcc519ecb7eff3487b59e48b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2c1fe0fafcc519ecb7eff3487b59e48b">&#9670;&#160;</a></span>joue()</h2>
+<a id="accc8cda6b6bd67db323d0827b33b0f05" name="accc8cda6b6bd67db323d0827b33b0f05"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#accc8cda6b6bd67db323d0827b33b0f05">&#9670;&#160;</a></span>joue()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -210,12 +206,17 @@ Fonctions</h2></td></tr>
         <tr>
           <td class="memname">void joue </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="struct_joueur.html">Joueur</a> *</td>          <td class="paramname"><span class="paramname"><em>joueur</em>, </span></td>
+          <td class="paramtype"><a class="el" href="struct_joueur.html">Joueur</a> *</td>          <td class="paramname"><span class="paramname"><em>joueur</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="struct_partie.html">Partie</a> *</td>          <td class="paramname"><span class="paramname"><em>partie</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="struct_partie.html">Partie</a> *</td>          <td class="paramname"><span class="paramname"><em>partie</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">char</td>          <td class="paramname"><span class="paramname"><em>action_forcee</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -223,46 +224,29 @@ Fonctions</h2></td></tr>
 <p>Permet au joueur actuel de choisir une action. </p>
 <dl class="params"><dt>Paramètres</dt><dd>
   <table class="params">
-    <tr><td class="paramdir">[in,out]</td><td class="paramname">joueur</td><td><a class="el" href="struct_joueur.html">Joueur</a> dont c'est le tour </td></tr>
-    <tr><td class="paramdir">[in,out]</td><td class="paramname">partie</td><td><a class="el" href="struct_partie.html">Partie</a> dans laquelle se déroule ce tour </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">joueur</td><td><a class="el" href="struct_joueur.html" title="Représente un joueur.">Joueur</a> dont c'est le tour </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">partie</td><td><a class="el" href="struct_partie.html" title="Partie en cours.">Partie</a> dans laquelle se déroule ce tour </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">action_forcee</td><td>Execute l'action a la place du joueur si non egale a un espace </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section see"><dt>Voir également</dt><dd><a class="el" href="partie_8c.html#a39ed07e32e6d742596c3bc3722574e77" title="Avance d&#39;un tour la partie, donne la main au prochain joueur/robot.">prochain_tour(Partie* partie)</a> </dd>
+<dl class="section see"><dt>Voir également</dt><dd>prochain_tour(Partie* partie) </dd>
 <dd>
-<a class="el" href="partie_8c.html#a263d438aab12ff10afef230684ad8295" title="Termine la manche.">fin_de_la_manche(Partie* partie, Joueur* joueur)</a> </dd>
+<a class="el" href="partie_8h.html#a263d438aab12ff10afef230684ad8295" title="Termine la manche.">fin_de_la_manche(Partie* partie, Joueur* joueur)</a> </dd>
 <dd>
-<a class="el" href="dictionnaire_8c.html#a4564e7878b2eb46404b414d723e299e8" title="Ajoute une lettre à un mot.">ajouter_lettre(Mot* mot, char lettre)</a> </dd>
+<a class="el" href="dictionnaire_8h.html#a4564e7878b2eb46404b414d723e299e8" title="Ajoute une lettre à un mot.">ajouter_lettre(Mot* mot, char lettre)</a> </dd>
 <dd>
-<a class="el" href="dictionnaire_8c.html#a6da9cf412be5c3ea3d11c173fdcfda62" title="Vérifie si un mot existe dans le dictionnaire.">mot_existe(Mot* mot)</a> </dd>
+<a class="el" href="dictionnaire_8h.html#a6da9cf412be5c3ea3d11c173fdcfda62" title="Vérifie si un mot existe dans le dictionnaire.">mot_existe(Mot* mot)</a> </dd>
 <dd>
 lettres_existent(Mot* mot) </dd></dl>
-
-</div>
-</div>
-<a id="a054e09ca89334b8308bc90d9caf81992" name="a054e09ca89334b8308bc90d9caf81992"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a054e09ca89334b8308bc90d9caf81992">&#9670;&#160;</a></span>test_joueur()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">void test_joueur </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Teste le composant <a class="el" href="struct_joueur.html">Joueur</a>. </p>
 
 </div>
 </div>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Généré par&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.10.0
+Généré par&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
 </small></address>
+</div><!-- doc-content -->
 </body>
 </html>

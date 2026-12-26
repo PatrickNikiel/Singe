@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['joueurs_0',['joueurs',['../struct_partie.html#a201ef0b12b8f0a3a54075bbbfc8a0dbb',1,'Partie']]]
+  ['humain_0',['humain',['../struct_joueur.html#a58f1c1988b6390ff3dfc50461902202a',1,'Joueur']]]
 ];

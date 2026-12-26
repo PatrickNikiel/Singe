@@ -3,12 +3,11 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.10.0"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>Quart de Singe: Référence du fichier partie.c</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="jquery.js"></script>
-<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
@@ -31,28 +30,49 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Généré par Doxygen 1.10.0 -->
+<!-- Généré par Doxygen 1.18.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": false,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
-<script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(function() {
-  initMenu('',true,false,'search.php','Recherche');
-  $(function() { init_search(); });
-});
-/* @license-end */
-</script>
-<div id="main-nav"></div>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Recherche" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
 <!-- window showing the filter options -->
-<div id="MSearchSelectWindow"
-     onmouseover="return searchBox.OnSearchSelectShow()"
-     onmouseout="return searchBox.OnSearchSelectHide()"
-     onkeydown="return searchBox.OnSearchSelectKey(event)">
+<div id="MSearchSelectWindow">
 </div>
 
 <!-- iframe showing the search results (closed by default) -->
@@ -70,6 +90,7 @@ $(function() {
 </div>
 
 </div><!-- top -->
+<div id="doc-content">
 <div class="header">
   <div class="summary">
 <a href="#func-members">Fonctions</a>  </div>
@@ -77,31 +98,27 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &quot;<a class="el" href="partie_8h_source.html">partie.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="dictionnaire_8h_source.html">dictionnaire.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="joueur_8h_source.html">joueur.h</a>&quot;</code><br />
 <code>#include &lt;assert.h&gt;</code><br />
 <code>#include &lt;stdlib.h&gt;</code><br />
 <code>#include &lt;string.h&gt;</code><br />
 <code>#include &lt;stdio.h&gt;</code><br />
 </div><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Fonctions</h2></td></tr>
-<tr class="memitem:ad84f214fd25b2b8329270ba2f0af299b" id="r_ad84f214fd25b2b8329270ba2f0af299b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad84f214fd25b2b8329270ba2f0af299b">init_partie</a> (<a class="el" href="struct_partie.html">Partie</a> *partie, char *ordre)</td></tr>
-<tr class="memdesc:ad84f214fd25b2b8329270ba2f0af299b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Commence la partie.  <br /></td></tr>
-<tr class="separator:ad84f214fd25b2b8329270ba2f0af299b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a39ed07e32e6d742596c3bc3722574e77" id="r_a39ed07e32e6d742596c3bc3722574e77"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a39ed07e32e6d742596c3bc3722574e77">prochain_tour</a> (<a class="el" href="struct_partie.html">Partie</a> *partie)</td></tr>
-<tr class="memdesc:a39ed07e32e6d742596c3bc3722574e77"><td class="mdescLeft">&#160;</td><td class="mdescRight">Avance d'un tour la partie, donne la main au prochain joueur/robot.  <br /></td></tr>
-<tr class="separator:a39ed07e32e6d742596c3bc3722574e77"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9932d428910aea9c2d1b0d1351693723" id="r_a9932d428910aea9c2d1b0d1351693723"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9932d428910aea9c2d1b0d1351693723">free_partie</a> (<a class="el" href="struct_partie.html">Partie</a> *partie)</td></tr>
+<tr class="memitem:a2337d444bc188d3c1fead60149899bb4" id="r_a2337d444bc188d3c1fead60149899bb4"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2337d444bc188d3c1fead60149899bb4">init_partie</a> (<a class="el" href="struct_partie.html">Partie</a> *partie, char *ordre, <a class="el" href="struct_dictionnaire.html">Dictionnaire</a> *dic)</td></tr>
+<tr class="memdesc:a2337d444bc188d3c1fead60149899bb4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Commence la partie.  <br /></td></tr>
+<tr class="memitem:acaa03cf54aac6770d20520abafc9e422" id="r_acaa03cf54aac6770d20520abafc9e422"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#acaa03cf54aac6770d20520abafc9e422">prochain_tour</a> (<a class="el" href="struct_partie.html">Partie</a> *partie, char action_forcee)</td></tr>
+<tr class="memdesc:acaa03cf54aac6770d20520abafc9e422"><td class="mdescLeft">&#160;</td><td class="mdescRight">Avance d'un tour la partie, donne la main au prochain joueur/robot.  <br /></td></tr>
+<tr class="memitem:a9932d428910aea9c2d1b0d1351693723" id="r_a9932d428910aea9c2d1b0d1351693723"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9932d428910aea9c2d1b0d1351693723">free_partie</a> (<a class="el" href="struct_partie.html">Partie</a> *partie)</td></tr>
 <tr class="memdesc:a9932d428910aea9c2d1b0d1351693723"><td class="mdescLeft">&#160;</td><td class="mdescRight">Supprime la partie et libère sa place mémoire.  <br /></td></tr>
-<tr class="separator:a9932d428910aea9c2d1b0d1351693723"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a263d438aab12ff10afef230684ad8295" id="r_a263d438aab12ff10afef230684ad8295"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a263d438aab12ff10afef230684ad8295">fin_de_la_manche</a> (<a class="el" href="struct_partie.html">Partie</a> *partie, <a class="el" href="struct_joueur.html">Joueur</a> *joueur)</td></tr>
+<tr class="memitem:a263d438aab12ff10afef230684ad8295" id="r_a263d438aab12ff10afef230684ad8295"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a263d438aab12ff10afef230684ad8295">fin_de_la_manche</a> (<a class="el" href="struct_partie.html">Partie</a> *partie, <a class="el" href="struct_joueur.html">Joueur</a> *joueur)</td></tr>
 <tr class="memdesc:a263d438aab12ff10afef230684ad8295"><td class="mdescLeft">&#160;</td><td class="mdescRight">Termine la manche.  <br /></td></tr>
-<tr class="separator:a263d438aab12ff10afef230684ad8295"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa4ef404e52e7eee49643f718758f2429" id="r_aa4ef404e52e7eee49643f718758f2429"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa4ef404e52e7eee49643f718758f2429">test_partie</a> ()</td></tr>
+<tr class="memitem:aa4ef404e52e7eee49643f718758f2429" id="r_aa4ef404e52e7eee49643f718758f2429"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa4ef404e52e7eee49643f718758f2429">test_partie</a> ()</td></tr>
 <tr class="memdesc:aa4ef404e52e7eee49643f718758f2429"><td class="mdescLeft">&#160;</td><td class="mdescRight">Test les fonctions du composant <a class="el" href="struct_partie.html">Partie</a>.  <br /></td></tr>
-<tr class="separator:aa4ef404e52e7eee49643f718758f2429"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<h2 class="groupheader">Documentation des fonctions</h2>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentation des fonctions</h2>
 <a id="a263d438aab12ff10afef230684ad8295" name="a263d438aab12ff10afef230684ad8295"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a263d438aab12ff10afef230684ad8295">&#9670;&#160;</a></span>fin_de_la_manche()</h2>
 
@@ -111,7 +128,7 @@ Fonctions</h2></td></tr>
         <tr>
           <td class="memname">void fin_de_la_manche </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="struct_partie.html">Partie</a> *</td>          <td class="paramname"><span class="paramname"><em>partie</em>, </span></td>
+          <td class="paramtype"><a class="el" href="struct_partie.html">Partie</a> *</td>          <td class="paramname"><span class="paramname"><em>partie</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -125,13 +142,13 @@ Fonctions</h2></td></tr>
 <dl class="params"><dt>Paramètres</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in,out]</td><td class="paramname">partie</td><td><a class="el" href="struct_partie.html">Partie</a> dont on termine une manche </td></tr>
-    <tr><td class="paramdir">[in,out]</td><td class="paramname">joueur</td><td><a class="el" href="struct_joueur.html">Joueur</a> qui a perdu la manche </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">joueur</td><td><a class="el" href="struct_joueur.html" title="Représente un joueur.">Joueur</a> qui a perdu la manche </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="section see"><dt>Voir également</dt><dd><a class="el" href="partie_8h.html#a9932d428910aea9c2d1b0d1351693723" title="Supprime la partie et libère sa place mémoire.">free_partie(Partie* partie)</a> </dd>
 <dd>
-<a class="el" href="partie_8h.html#a39ed07e32e6d742596c3bc3722574e77" title="Avance d&#39;un tour la partie, donne la main au prochain joueur/robot.">prochain_tour(Partie* partie)</a> </dd></dl>
+prochain_tour(Partie* partie) </dd></dl>
 
 </div>
 </div>
@@ -153,7 +170,7 @@ Fonctions</h2></td></tr>
 <p>Supprime la partie et libère sa place mémoire. </p>
 <dl class="params"><dt>Paramètres</dt><dd>
   <table class="params">
-    <tr><td class="paramdir">[out]</td><td class="paramname">mot</td><td><a class="el" href="struct_partie.html">Partie</a> à supprimer </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">partie</td><td><a class="el" href="struct_partie.html">Partie</a> à supprimer </td></tr>
   </table>
   </dd>
 </dl>
@@ -161,8 +178,8 @@ Fonctions</h2></td></tr>
 
 </div>
 </div>
-<a id="ad84f214fd25b2b8329270ba2f0af299b" name="ad84f214fd25b2b8329270ba2f0af299b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad84f214fd25b2b8329270ba2f0af299b">&#9670;&#160;</a></span>init_partie()</h2>
+<a id="a2337d444bc188d3c1fead60149899bb4" name="a2337d444bc188d3c1fead60149899bb4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2337d444bc188d3c1fead60149899bb4">&#9670;&#160;</a></span>init_partie()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -170,12 +187,17 @@ Fonctions</h2></td></tr>
         <tr>
           <td class="memname">void init_partie </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="struct_partie.html">Partie</a> *</td>          <td class="paramname"><span class="paramname"><em>partie</em>, </span></td>
+          <td class="paramtype"><a class="el" href="struct_partie.html">Partie</a> *</td>          <td class="paramname"><span class="paramname"><em>partie</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>ordre</em></span>&#160;)</td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>ordre</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_dictionnaire.html">Dictionnaire</a> *</td>          <td class="paramname"><span class="paramname"><em>dic</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -185,14 +207,15 @@ Fonctions</h2></td></tr>
   <table class="params">
     <tr><td class="paramdir">[in,out]</td><td class="paramname">partie</td><td><a class="el" href="struct_partie.html">Partie</a> dans laquelle se passe le jeu </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">ordre</td><td>Ordre des joueurs et des robots dans lequels ils vont jouer </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">dic</td><td><a class="el" href="struct_dictionnaire.html" title="Contient les statistiques du dictionnaire.">Dictionnaire</a> utilisée pour le lancement de la partie </td></tr>
   </table>
   </dd>
 </dl>
 
 </div>
 </div>
-<a id="a39ed07e32e6d742596c3bc3722574e77" name="a39ed07e32e6d742596c3bc3722574e77"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a39ed07e32e6d742596c3bc3722574e77">&#9670;&#160;</a></span>prochain_tour()</h2>
+<a id="acaa03cf54aac6770d20520abafc9e422" name="acaa03cf54aac6770d20520abafc9e422"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acaa03cf54aac6770d20520abafc9e422">&#9670;&#160;</a></span>prochain_tour()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -200,8 +223,12 @@ Fonctions</h2></td></tr>
         <tr>
           <td class="memname">void prochain_tour </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="struct_partie.html">Partie</a> *</td>          <td class="paramname"><span class="paramname"><em>partie</em></span></td><td>)</td>
+          <td class="paramtype"><a class="el" href="struct_partie.html">Partie</a> *</td>          <td class="paramname"><span class="paramname"><em>partie</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">const char</td>          <td class="paramname"><span class="paramname"><em>action_forcee</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -210,6 +237,7 @@ Fonctions</h2></td></tr>
 <dl class="params"><dt>Paramètres</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in,out]</td><td class="paramname">partie</td><td><a class="el" href="struct_partie.html">Partie</a> dans laquelle se passe le jeu </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">action_forcee</td><td>Execute l'action a la place du prochain joueur si elle n'est pas egale a un espace </td></tr>
   </table>
   </dd>
 </dl>
@@ -225,7 +253,7 @@ Fonctions</h2></td></tr>
         <tr>
           <td class="memname">void test_partie </td>
           <td>(</td>
-          <td class="paramname"><span class="paramname"></span></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -238,7 +266,8 @@ Fonctions</h2></td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Généré par&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.10.0
+Généré par&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
 </small></address>
+</div><!-- doc-content -->
 </body>
 </html>

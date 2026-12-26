@@ -3,12 +3,11 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.10.0"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>Quart de Singe: Référence de la structure Joueur</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="jquery.js"></script>
-<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
@@ -31,28 +30,49 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Généré par Doxygen 1.10.0 -->
+<!-- Généré par Doxygen 1.18.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": false,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
-<script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(function() {
-  initMenu('',true,false,'search.php','Recherche');
-  $(function() { init_search(); });
-});
-/* @license-end */
-</script>
-<div id="main-nav"></div>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Recherche" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
 <!-- window showing the filter options -->
-<div id="MSearchSelectWindow"
-     onmouseover="return searchBox.OnSearchSelectShow()"
-     onmouseout="return searchBox.OnSearchSelectHide()"
-     onkeydown="return searchBox.OnSearchSelectKey(event)">
+<div id="MSearchSelectWindow">
 </div>
 
 <!-- iframe showing the search results (closed by default) -->
@@ -70,6 +90,7 @@ $(function() {
 </div>
 
 </div><!-- top -->
+<div id="doc-content">
 <div class="header">
   <div class="summary">
 <a href="#pub-attribs">Attributs publics</a> &#124;
@@ -78,83 +99,38 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
+<p>Représente un joueur.  
+ <a href="#details">Plus de détails...</a></p>
+
 <p><code>#include &lt;<a class="el" href="joueur_8h_source.html">joueur.h</a>&gt;</code></p>
 <table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Attributs publics</h2></td></tr>
-<tr class="memitem:a713283c894c151e57b4faeb2d26619ba" id="r_a713283c894c151e57b4faeb2d26619ba"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a713283c894c151e57b4faeb2d26619ba">quarts</a></td></tr>
-<tr class="separator:a713283c894c151e57b4faeb2d26619ba"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aff12f7a6edd374b1b1559a7388b4dda8" id="r_aff12f7a6edd374b1b1559a7388b4dda8"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aff12f7a6edd374b1b1559a7388b4dda8">numero</a></td></tr>
-<tr class="separator:aff12f7a6edd374b1b1559a7388b4dda8"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a58f1c1988b6390ff3dfc50461902202a" id="r_a58f1c1988b6390ff3dfc50461902202a"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a58f1c1988b6390ff3dfc50461902202a">humain</a></td></tr>
-<tr class="separator:a58f1c1988b6390ff3dfc50461902202a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:adae54cbddbb9393125cc1c2b412b745e" id="r_adae54cbddbb9393125cc1c2b412b745e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="struct_mot.html">Mot</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adae54cbddbb9393125cc1c2b412b745e">mot</a></td></tr>
-<tr class="separator:adae54cbddbb9393125cc1c2b412b745e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a713283c894c151e57b4faeb2d26619ba" id="r_a713283c894c151e57b4faeb2d26619ba"><td class="memItemLeft"><a id="a713283c894c151e57b4faeb2d26619ba" name="a713283c894c151e57b4faeb2d26619ba"></a>
+int&#160;</td><td class="memItemRight"><b>quarts</b></td></tr>
+<tr class="memdesc:a713283c894c151e57b4faeb2d26619ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Quarts de singe. <br /></td></tr>
+<tr class="memitem:aff12f7a6edd374b1b1559a7388b4dda8" id="r_aff12f7a6edd374b1b1559a7388b4dda8"><td class="memItemLeft"><a id="aff12f7a6edd374b1b1559a7388b4dda8" name="aff12f7a6edd374b1b1559a7388b4dda8"></a>
+int&#160;</td><td class="memItemRight"><b>numero</b></td></tr>
+<tr class="memdesc:aff12f7a6edd374b1b1559a7388b4dda8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Numero du joueur. <br /></td></tr>
+<tr class="memitem:a58f1c1988b6390ff3dfc50461902202a" id="r_a58f1c1988b6390ff3dfc50461902202a"><td class="memItemLeft"><a id="a58f1c1988b6390ff3dfc50461902202a" name="a58f1c1988b6390ff3dfc50461902202a"></a>
+int&#160;</td><td class="memItemRight"><b>humain</b></td></tr>
+<tr class="memdesc:a58f1c1988b6390ff3dfc50461902202a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Est humain si est égal à 1, si non c'est un robot. <br /></td></tr>
+<tr class="memitem:ad2d28cbd2ffcffab41c5256685cc392a" id="r_ad2d28cbd2ffcffab41c5256685cc392a"><td class="memItemLeft"><a id="ad2d28cbd2ffcffab41c5256685cc392a" name="ad2d28cbd2ffcffab41c5256685cc392a"></a>
+<a class="el" href="struct_robot.html">Robot</a>&#160;</td><td class="memItemRight"><b>robot</b></td></tr>
+<tr class="memdesc:ad2d28cbd2ffcffab41c5256685cc392a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Information du robot si il n'est pas humain. <br /></td></tr>
+<tr class="memitem:adae54cbddbb9393125cc1c2b412b745e" id="r_adae54cbddbb9393125cc1c2b412b745e"><td class="memItemLeft"><a id="adae54cbddbb9393125cc1c2b412b745e" name="adae54cbddbb9393125cc1c2b412b745e"></a>
+<a class="el" href="struct_mot.html">Mot</a>&#160;</td><td class="memItemRight"><b>mot</b></td></tr>
 </table>
-<h2 class="groupheader">Documentation des données membres</h2>
-<a id="a58f1c1988b6390ff3dfc50461902202a" name="a58f1c1988b6390ff3dfc50461902202a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a58f1c1988b6390ff3dfc50461902202a">&#9670;&#160;</a></span>humain</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">int Joueur::humain</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="adae54cbddbb9393125cc1c2b412b745e" name="adae54cbddbb9393125cc1c2b412b745e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#adae54cbddbb9393125cc1c2b412b745e">&#9670;&#160;</a></span>mot</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="struct_mot.html">Mot</a> Joueur::mot</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="aff12f7a6edd374b1b1559a7388b4dda8" name="aff12f7a6edd374b1b1559a7388b4dda8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aff12f7a6edd374b1b1559a7388b4dda8">&#9670;&#160;</a></span>numero</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">int Joueur::numero</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a713283c894c151e57b4faeb2d26619ba" name="a713283c894c151e57b4faeb2d26619ba"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a713283c894c151e57b4faeb2d26619ba">&#9670;&#160;</a></span>quarts</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">int Joueur::quarts</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<hr/>La documentation de cette structure a été générée à partir du fichier suivant :<ul>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Description détaillée</h2>
+<div class="textblock"><p>Représente un joueur. </p>
+</div><hr/>La documentation de cette structure a été générée à partir du fichier suivant :<ul>
 <li><a class="el" href="joueur_8h_source.html">joueur.h</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Généré par&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.10.0
+Généré par&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
 </small></address>
+</div><!-- doc-content -->
 </body>
 </html>
