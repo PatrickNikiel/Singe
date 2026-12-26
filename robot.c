@@ -69,6 +69,6 @@ void test_robot() {
 	char choice = bluff(&robot, &dic, 'A');
 	assert(choice >= 'A' && choice <= 'Z');
 	
-	printf("Test robot reussi");
+	printf("Test robot reussi\n");
 
 }

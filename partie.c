@@ -57,7 +57,7 @@ void fin_de_la_manche(Partie* partie, Joueur* joueur) {
 }
 
 void test_partie() {
-	printf("Test partie\n");
+	printf("DEBUT TEST - partie\n");
 	Partie partie;
 	Dictionnaire dic;
 	init_dictionnaire(&dic);
@@ -79,5 +79,5 @@ void test_partie() {
 
 	//free_partie(&partie);
 	//assert(partie.state == PARTIE_OFF);
-	printf("Test partie reussi\n");
+	printf("FIN TEST - partie reussi\n");
 }

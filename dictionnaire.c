@@ -228,10 +228,8 @@ void test_dictionnaire() {
 
 
 	char* lettres = lettres_suivante("ACA");
-	printf("%s", lettres);
 	assert(strcmp(lettres, "BCDGJLNRTU")==0);
 	free(lettres);
-	printf("lettres: [%s]", lettres);
 
 	free_dictionnaire(&dic);
 	printf("Test dictionnaire reussi\n");
