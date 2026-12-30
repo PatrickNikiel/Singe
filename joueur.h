@@ -17,7 +17,6 @@ typedef struct Joueur {
 	int numero; ///< Numero du joueur
 	int humain; ///< Est humain si est égal à 1, si non c'est un robot
 	Robot robot; ///< Information du robot si il n'est pas humain
-	Mot mot;
 } Joueur;
 
 /**
@@ -42,11 +41,6 @@ void init_joueur(Joueur* joueur, int est_humain, int numero);
  */
 void joue(Joueur* joueur, Partie* partie, char action_forcee);
 
-/**
- * @brief Supprime une structure joueur
- * @param[in,out] joueur Joueur qui sera supprimer
- */
-void free_joueur(Joueur* joueur);
 
 /**
  * @brief Teste le composant Joueur
