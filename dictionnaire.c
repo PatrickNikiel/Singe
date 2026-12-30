@@ -103,6 +103,7 @@ void init_dictionnaire(Dictionnaire* dic) {
 	}
 
 	while (fgets(ligne, sizeof(ligne), fichier) != NULL) {
+		ligne[strcspn(ligne, "\n")] = '\0';
 		int i = 0;
 		char precedent = ligne[i];
 		char prochain = ligne[i+1];
@@ -178,7 +179,6 @@ void free_dictionnaire(Dictionnaire* dic) {
 void test_dictionnaire() {
 	Mot mot;
 	init_mot(&mot);
-
 	assert(mot.longueur == 0);
 	assert(mot.lettres[0] == '\0');
 
@@ -220,12 +220,15 @@ void test_dictionnaire() {
 	free_mot(&mot);
 	free_mot(&mot_test);
 
+
+	
+
 	Dictionnaire dic;
 	init_dictionnaire(&dic);
-	assert(dic.longueurMax == 16);
-	assert(dic.totalProbas == 4057279);
-	assert(dic.probas[('A'-'A')*MAX_LETTRES+'C'].occurences > 0);
 
+	assert(dic.longueurMax == 15);  // Anciennemement 16
+	assert(dic.totalProbas == 3688194); // Anciennemement 4057279
+	assert(dic.probas[('A'-'A')*MAX_LETTRES+'C'].occurences > 0);
 
 	char* lettres = lettres_suivante("ACA");
 	assert(strcmp(lettres, "BCDGJLNRTU")==0);
@@ -233,5 +236,7 @@ void test_dictionnaire() {
 
 	free_dictionnaire(&dic);
 	printf("Test dictionnaire reussi\n");
+
+
 	return;
 }
