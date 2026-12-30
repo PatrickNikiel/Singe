@@ -31,10 +31,13 @@ typedef struct {
 	int longueurMax; ///< Taille du mot le plus grand
 } Dictionnaire;
 
+/**
+ * @brief Contient les sinformations concernant un mot
+*/
 typedef struct {
-	char* lettres;
-	int longueur;
-	int capacite;
+	char* lettres; ///<Les lettres du mot
+	int longueur; ///<La longueur du mot
+	int capacite; ///<L'espace mémoire alloué dynamiquement
 } Mot;
 
 /**
