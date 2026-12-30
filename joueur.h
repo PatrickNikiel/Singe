@@ -7,6 +7,9 @@
 #include "dictionnaire.h"
 #include "robot.h"
 
+/**
+ * @brief Partie du jeu
+*/
 typedef struct Partie Partie;
 
 /**

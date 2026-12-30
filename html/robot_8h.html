@@ -93,9 +93,8 @@ Classes</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Fonctions</h2></td></tr>
-<tr class="memitem:aa59973541b57cc51563b80bd29a78cc3" id="r_aa59973541b57cc51563b80bd29a78cc3"><td class="memItemLeft" align="right" valign="top"><a id="aa59973541b57cc51563b80bd29a78cc3" name="aa59973541b57cc51563b80bd29a78cc3"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><b>init_robot</b> (<a class="el" href="struct_robot.html">Robot</a> *rob)</td></tr>
-<tr class="memdesc:aa59973541b57cc51563b80bd29a78cc3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialise un robot. <br /></td></tr>
+<tr class="memitem:aa59973541b57cc51563b80bd29a78cc3" id="r_aa59973541b57cc51563b80bd29a78cc3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa59973541b57cc51563b80bd29a78cc3">init_robot</a> (<a class="el" href="struct_robot.html">Robot</a> *rob)</td></tr>
+<tr class="memdesc:aa59973541b57cc51563b80bd29a78cc3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialise un robot.  <br /></td></tr>
 <tr class="separator:aa59973541b57cc51563b80bd29a78cc3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac5f9a9ea33dba21e35d6aab19102f20e" id="r_ac5f9a9ea33dba21e35d6aab19102f20e"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac5f9a9ea33dba21e35d6aab19102f20e">decision</a> (int reussis, int total, int tour)</td></tr>
 <tr class="memdesc:ac5f9a9ea33dba21e35d6aab19102f20e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prend une decision considérée risquée selon des statistiques si la fonction retourne vraie.  <br /></td></tr>
@@ -152,6 +151,7 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>test_robot</b> ()</td
   <table class="params">
     <tr><td class="paramdir">[in,out]</td><td class="paramname">rob</td><td><a class="el" href="struct_robot.html" title="Utilisateur robot qui joue automatiquement.">Robot</a> qui va bluffer </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">dic</td><td><a class="el" href="struct_dictionnaire.html" title="Contient les statistiques du dictionnaire.">Dictionnaire</a> </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">precedent</td><td>Lettre précédemment saisie </td></tr>
   </table>
   </dd>
 </dl>
@@ -286,6 +286,31 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>test_robot</b> ()</td
   </dd>
 </dl>
 <dl class="section return"><dt>Renvoie</dt><dd>1 si le robot doit questionner, 0 si le robot ne doit pas questionner </dd></dl>
+
+</div>
+</div>
+<a id="aa59973541b57cc51563b80bd29a78cc3" name="aa59973541b57cc51563b80bd29a78cc3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa59973541b57cc51563b80bd29a78cc3">&#9670;&#160;</a></span>init_robot()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void init_robot </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_robot.html">Robot</a> *</td>          <td class="paramname"><span class="paramname"><em>rob</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Initialise un robot. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[out]</td><td class="paramname"><a class="el" href="struct_robot.html" title="Utilisateur robot qui joue automatiquement.">Robot</a></td><td>qui va être initialisé </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>

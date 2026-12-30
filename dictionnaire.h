@@ -5,13 +5,21 @@
 
 
 #pragma once
+/**
+ * @brief Chemin vers le fichier du dictionnaire
+*/
 extern const char* const CHEMIN_DICTIONNAIRE;
 
 #include<stdio.h>
 #include <stdlib.h>
 #include <string.h>
 
-enum{MAX_LETTRES=26};
+/**
+ * @brief Constantes
+*/
+enum{
+	MAX_LETTRES=26 ///< Nombre de lettres dans l'alphabet
+};
 
 /**
  * @brief Represente le nombre de fois qu'une lettre suive une autre

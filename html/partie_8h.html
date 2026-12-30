@@ -96,6 +96,7 @@ Classes</h2></td></tr>
 Définitions de type</h2></td></tr>
 <tr class="memitem:ad2ad7f032ff7045e5e7b512a42878654" id="r_ad2ad7f032ff7045e5e7b512a42878654"><td class="memItemLeft" align="right" valign="top"><a id="ad2ad7f032ff7045e5e7b512a42878654" name="ad2ad7f032ff7045e5e7b512a42878654"></a>
 typedef struct Joueur&#160;</td><td class="memItemRight" valign="bottom"><b>Joueur</b></td></tr>
+<tr class="memdesc:ad2ad7f032ff7045e5e7b512a42878654"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="struct_joueur.html" title="Représente un joueur.">Joueur</a> de la partie. <br /></td></tr>
 <tr class="separator:ad2ad7f032ff7045e5e7b512a42878654"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7ea5c1778f2c5b82bf15dd0c85eefdec" id="r_a7ea5c1778f2c5b82bf15dd0c85eefdec"><td class="memItemLeft" align="right" valign="top"><a id="a7ea5c1778f2c5b82bf15dd0c85eefdec" name="a7ea5c1778f2c5b82bf15dd0c85eefdec"></a>
 typedef struct Partie&#160;</td><td class="memItemRight" valign="bottom"><b>Partie</b></td></tr>
@@ -104,10 +105,10 @@ typedef struct Partie&#160;</td><td class="memItemRight" valign="bottom"><b>Part
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="enum-members" name="enum-members"></a>
 Énumérations</h2></td></tr>
-<tr class="memitem:a34a7bea788bdb500fa58533f14e2794d" id="r_a34a7bea788bdb500fa58533f14e2794d"><td class="memItemLeft" align="right" valign="top"><a id="a34a7bea788bdb500fa58533f14e2794d" name="a34a7bea788bdb500fa58533f14e2794d"></a>enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a34a7bea788bdb500fa58533f14e2794d">Etats</a> { <b>PARTIE_ON</b> = 1
-, <b>PARTIE_OFF</b> = 0
+<tr class="memitem:a34a7bea788bdb500fa58533f14e2794d" id="r_a34a7bea788bdb500fa58533f14e2794d"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a34a7bea788bdb500fa58533f14e2794d">Etats</a> { <a class="el" href="#a34a7bea788bdb500fa58533f14e2794da26cd4038ccf98b99b2bfbbb7c62ce442">PARTIE_ON</a> = 1
+, <a class="el" href="#a34a7bea788bdb500fa58533f14e2794da19cacff9a65fa5d67338227fde5c3418">PARTIE_OFF</a> = 0
  }</td></tr>
-<tr class="memdesc:a34a7bea788bdb500fa58533f14e2794d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Etats de la partie. <br /></td></tr>
+<tr class="memdesc:a34a7bea788bdb500fa58533f14e2794d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Etats de la partie.  <a href="#a34a7bea788bdb500fa58533f14e2794d">Plus de détails...</a><br /></td></tr>
 <tr class="separator:a34a7bea788bdb500fa58533f14e2794d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
@@ -131,7 +132,30 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>test_partie</b> ()</t
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Description détaillée</h2>
 <div class="textblock"><p>Composant partie. </p>
-</div><h2 class="groupheader">Documentation des fonctions</h2>
+</div><h2 class="groupheader">Documentation du type de l'énumération</h2>
+<a id="a34a7bea788bdb500fa58533f14e2794d" name="a34a7bea788bdb500fa58533f14e2794d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a34a7bea788bdb500fa58533f14e2794d">&#9670;&#160;</a></span>Etats</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="#a34a7bea788bdb500fa58533f14e2794d">Etats</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Etats de la partie. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Valeurs énumérées</th></tr><tr><td class="fieldname"><a id="a34a7bea788bdb500fa58533f14e2794da26cd4038ccf98b99b2bfbbb7c62ce442" name="a34a7bea788bdb500fa58533f14e2794da26cd4038ccf98b99b2bfbbb7c62ce442"></a>PARTIE_ON&#160;</td><td class="fielddoc"><p><a class="el" href="struct_partie.html" title="Partie en cours.">Partie</a> en cours. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a34a7bea788bdb500fa58533f14e2794da19cacff9a65fa5d67338227fde5c3418" name="a34a7bea788bdb500fa58533f14e2794da19cacff9a65fa5d67338227fde5c3418"></a>PARTIE_OFF&#160;</td><td class="fielddoc"><p><a class="el" href="struct_partie.html" title="Partie en cours.">Partie</a> finie. </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<h2 class="groupheader">Documentation des fonctions</h2>
 <a id="a263d438aab12ff10afef230684ad8295" name="a263d438aab12ff10afef230684ad8295"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a263d438aab12ff10afef230684ad8295">&#9670;&#160;</a></span>fin_de_la_manche()</h2>
 

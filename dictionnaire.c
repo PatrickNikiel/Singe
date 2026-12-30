@@ -126,7 +126,7 @@ char* lettres_suivante(char* mot) {
 	FILE* fichier = fopen(CHEMIN_DICTIONNAIRE, "r");
 	char ligne[100];
 	char* resultats;
-	resultats = malloc(sizeof(char)*MAX_LETTRES);
+	resultats = malloc(sizeof(char)*(MAX_LETTRES+1));
 	for (int i=0; i<MAX_LETTRES; i++) {
 		resultats[i] = '\0';
 	}

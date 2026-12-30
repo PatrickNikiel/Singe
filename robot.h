@@ -20,6 +20,7 @@ typedef struct {
 
 /**
  * @brief Initialise un robot
+ * @param[out] Robot qui va être initialisé
 */
 void init_robot(Robot* rob);
 /**
@@ -43,6 +44,7 @@ int doit_bluffer(Robot *robot, int tour);
  * @brief Retourne un prochain caractère de mot plus ou moins crédible
  * @param[in, out] rob Robot qui va bluffer
  * @param[in] dic Dictionnaire
+ * @param[in] precedent Lettre précédemment saisie
  * @return Caractère que le robot utilisera pour bluffer
 */
 char bluff(Robot *rob, Dictionnaire* dic, char precedent);

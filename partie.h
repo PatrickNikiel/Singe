@@ -6,12 +6,19 @@
 #pragma once
 
 #include "dictionnaire.h"
+
+/**
+ * @brief Joueur de la partie
+*/
 typedef struct Joueur Joueur;
 
 /**
  * @brief Etats de la partie
 */
-enum Etats { PARTIE_ON = 1, PARTIE_OFF = 0 };
+enum Etats {
+	PARTIE_ON = 1, ///< Partie en cours
+	PARTIE_OFF = 0 ///< Partie finie
+};
 
 /**
  * @brief Partie en cours

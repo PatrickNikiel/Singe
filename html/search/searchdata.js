@@ -7,7 +7,8 @@ var indexSectionsWithContent =
   4: "bcdhjlnopqrst",
   5: "jp",
   6: "e",
-  7: "p"
+  7: "mp",
+  8: "p"
 };
 
 var indexSectionNames =
@@ -19,7 +20,8 @@ var indexSectionNames =
   4: "variables",
   5: "typedefs",
   6: "enums",
-  7: "pages"
+  7: "enumvalues",
+  8: "pages"
 };
 
 var indexSectionLabels =
@@ -31,6 +33,7 @@ var indexSectionLabels =
   4: "Variables",
   5: "Définitions de type",
   6: "Énumérations",
-  7: "Pages"
+  7: "Valeurs énumérées",
+  8: "Pages"
 };
 
