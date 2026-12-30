@@ -1,5 +1,7 @@
 var searchData=
 [
-  ['occurences_0',['occurences',['../struct_probabilite.html#a49d78a84c09bf929710dd66d65388cdb',1,'Probabilite']]],
-  ['ordre_1',['ordre',['../struct_partie.html#af6aa64af85238943b1f3f875bc181915',1,'Partie']]]
+  ['nbbluff_0',['nbBluff',['../struct_robot.html#a7bae25cd29269d7613d27ddc761a17b2',1,'Robot']]],
+  ['nbdemandes_1',['nbDemandes',['../struct_robot.html#a78e91ab1052886ab5aecf41d0a20131a',1,'Robot']]],
+  ['nbjoueurs_2',['nbJoueurs',['../struct_partie.html#a3891cb52829c5be5f199edfc628ad11a',1,'Partie']]],
+  ['numero_3',['numero',['../struct_joueur.html#aff12f7a6edd374b1b1559a7388b4dda8',1,'Joueur']]]
 ];

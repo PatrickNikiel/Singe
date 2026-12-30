@@ -20,7 +20,7 @@ typedef struct {
 
 /**
  * @brief Initialise un robot
- * @param[out] Robot qui va être initialisé
+ * @param[out] rob Robot qui va être initialisé
 */
 void init_robot(Robot* rob);
 /**
@@ -67,7 +67,11 @@ char complete(Robot* rob, char* mot);
 
 /**
  * @brief Detruit un robot
+ * @param[in, out] robot Robot à détruire
 */
 void free_robot(Robot* robot);
 
+/**
+ * @brief Teste le composant robot
+*/
 void test_robot();

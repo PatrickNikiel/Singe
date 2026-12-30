@@ -111,12 +111,12 @@ Fonctions</h2></td></tr>
 <tr class="memitem:ad889e9c1826e3842c0e9cc29b9a34e1f" id="r_ad889e9c1826e3842c0e9cc29b9a34e1f"><td class="memItemLeft" align="right" valign="top">char&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad889e9c1826e3842c0e9cc29b9a34e1f">complete</a> (<a class="el" href="struct_robot.html">Robot</a> *rob, char *mot)</td></tr>
 <tr class="memdesc:ad889e9c1826e3842c0e9cc29b9a34e1f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retourne un caractère qui complete ou continue un mot aléatoire du dictionnaire, le robot abandonne si il ne trouve pas de mot dans le dictionnaire qui commence par le paramètre mot.  <br /></td></tr>
 <tr class="separator:ad889e9c1826e3842c0e9cc29b9a34e1f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad772d9d187264749e745969868bdcca2" id="r_ad772d9d187264749e745969868bdcca2"><td class="memItemLeft" align="right" valign="top"><a id="ad772d9d187264749e745969868bdcca2" name="ad772d9d187264749e745969868bdcca2"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><b>free_robot</b> (<a class="el" href="struct_robot.html">Robot</a> *robot)</td></tr>
-<tr class="memdesc:ad772d9d187264749e745969868bdcca2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Detruit un robot. <br /></td></tr>
+<tr class="memitem:ad772d9d187264749e745969868bdcca2" id="r_ad772d9d187264749e745969868bdcca2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad772d9d187264749e745969868bdcca2">free_robot</a> (<a class="el" href="struct_robot.html">Robot</a> *robot)</td></tr>
+<tr class="memdesc:ad772d9d187264749e745969868bdcca2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Detruit un robot.  <br /></td></tr>
 <tr class="separator:ad772d9d187264749e745969868bdcca2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:acda9822467e7da4e02132b9a8399a9a1" id="r_acda9822467e7da4e02132b9a8399a9a1"><td class="memItemLeft" align="right" valign="top"><a id="acda9822467e7da4e02132b9a8399a9a1" name="acda9822467e7da4e02132b9a8399a9a1"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>test_robot</b> ()</td></tr>
+<tr class="memdesc:acda9822467e7da4e02132b9a8399a9a1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Teste le composant robot. <br /></td></tr>
 <tr class="separator:acda9822467e7da4e02132b9a8399a9a1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Description détaillée</h2>
@@ -289,6 +289,31 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>test_robot</b> ()</td
 
 </div>
 </div>
+<a id="ad772d9d187264749e745969868bdcca2" name="ad772d9d187264749e745969868bdcca2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad772d9d187264749e745969868bdcca2">&#9670;&#160;</a></span>free_robot()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void free_robot </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_robot.html">Robot</a> *</td>          <td class="paramname"><span class="paramname"><em>robot</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Detruit un robot. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">robot</td><td><a class="el" href="struct_robot.html" title="Utilisateur robot qui joue automatiquement.">Robot</a> à détruire </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
 <a id="aa59973541b57cc51563b80bd29a78cc3" name="aa59973541b57cc51563b80bd29a78cc3"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa59973541b57cc51563b80bd29a78cc3">&#9670;&#160;</a></span>init_robot()</h2>
 
@@ -307,7 +332,7 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>test_robot</b> ()</td
 <p>Initialise un robot. </p>
 <dl class="params"><dt>Paramètres</dt><dd>
   <table class="params">
-    <tr><td class="paramdir">[out]</td><td class="paramname"><a class="el" href="struct_robot.html" title="Utilisateur robot qui joue automatiquement.">Robot</a></td><td>qui va être initialisé </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">rob</td><td><a class="el" href="struct_robot.html" title="Utilisateur robot qui joue automatiquement.">Robot</a> qui va être initialisé </td></tr>
   </table>
   </dd>
 </dl>
