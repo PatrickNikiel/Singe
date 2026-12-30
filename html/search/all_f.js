@@ -1,5 +1,6 @@
 var searchData=
 [
-  ['saisir_5fmot_0',['saisir_mot',['../dictionnaire_8h.html#a434bd5cad02b518172e56087e4ec590c',1,'dictionnaire.c']]],
-  ['state_1',['state',['../struct_partie.html#a4d2bd4e7cefe0783b49a35fddd6dac84',1,'Partie']]]
+  ['robot_0',['Robot',['../struct_robot.html',1,'']]],
+  ['robot_1',['robot',['../struct_joueur.html#ad2d28cbd2ffcffab41c5256685cc392a',1,'Joueur']]],
+  ['robot_2eh_2',['robot.h',['../robot_8h.html',1,'']]]
 ];

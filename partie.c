@@ -58,10 +58,11 @@ void fin_de_la_manche(Partie* partie, Joueur* joueur) {
 
 void test_partie() {
 	printf("DEBUT TEST - partie\n");
+	//Test innitialisation
 	Partie partie;
 	Dictionnaire dic;
 	init_dictionnaire(&dic);
-	init_partie(&partie, "HH", &dic); // Pour tester le '?' tant que l'on n'a pas fait les robots.
+	init_partie(&partie, "HH", &dic); //HH pour tester, les robot jouent aléatoirement donc les tests sont impossible
 	
 	assert(partie.nbJoueurs == 2);
 	assert(partie.tour == 0);
@@ -70,10 +71,9 @@ void test_partie() {
 	assert(partie.joueurs[0]->quarts == 0);
 	assert(!strcmp("HH", partie.ordre));
 
-	/*
-		 assert(partie.joueurs[3]->quarts == 0);
-		 */
-
+	prochain_tour(&partie, 'A');
+	assert(partie.tour == 1);
+	prochain_tour(&partie, 'A');
 	prochain_tour(&partie, 'A');
 
 

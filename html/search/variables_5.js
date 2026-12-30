@@ -1,7 +1,6 @@
 var searchData=
 [
-  ['nbbluff_0',['nbBluff',['../struct_robot.html#a7bae25cd29269d7613d27ddc761a17b2',1,'Robot']]],
-  ['nbdemandes_1',['nbDemandes',['../struct_robot.html#a78e91ab1052886ab5aecf41d0a20131a',1,'Robot']]],
-  ['nbjoueurs_2',['nbJoueurs',['../struct_partie.html#a3891cb52829c5be5f199edfc628ad11a',1,'Partie']]],
-  ['numero_3',['numero',['../struct_joueur.html#aff12f7a6edd374b1b1559a7388b4dda8',1,'Joueur']]]
+  ['lettres_0',['lettres',['../struct_mot.html#ae2d2c6f08b5d8e3b0cac6b08dec40b14',1,'Mot']]],
+  ['longueur_1',['longueur',['../struct_mot.html#aea7987b0518b46924942a31607621bf7',1,'Mot']]],
+  ['longueurmax_2',['longueurMax',['../struct_dictionnaire.html#a66ba92aa2c7ededc1c248ce20eec3ede',1,'Dictionnaire']]]
 ];
