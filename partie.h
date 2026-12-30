@@ -30,6 +30,7 @@ typedef struct Partie {
 	Joueur** joueurs; ///< Liste de joueurs
 	char* ordre; ///< Ordre des joueurs
 	Dictionnaire* dic; ///< Dictionnaire de la partie
+	Mot mot; ///< Mot d'une manche
 } Partie;
 
 /**
