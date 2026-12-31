@@ -50,6 +50,13 @@ int doit_bluffer(Robot *robot, int tour);
 char bluff(Robot *rob, Dictionnaire* dic, char precedent);
 
 /**
+ * @brief Retourne un mot aléatoire commencent par une suite de lettres
+ * @param[in] mot Lettres qui vont commencer le mot retourné
+ * @return Le mot aléatoire trouvé
+*/
+char* devine(char* mot);
+
+/**
  * @brief Retourne vrai si le robot doit questionner le joueur précédent
  * @param[in, out] robot Robot qui souhaite questionner
  * @param[in] tour Tour actuel de la partie

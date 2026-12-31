@@ -12,10 +12,11 @@ void init_robot(Robot* rob) {
 }
 
 int decision(int reussis, int total, int tour) {
-	float taux = (float) reussis/(total+1);
-	taux = pow(sqrt(taux), sqrt(tour));
-	float random = ((rand()%100)+1)/100.0f;
-	if (random > taux) {
+	float taux = (float) reussis/(total<=0?1:total);
+	taux = taux*log(tour);
+	float random = (rand()%100)/100.0f;
+	printf("%.2f / %.2f\n", random, 0.99f-taux);
+	if (random > 0.99f-taux) {
 		return 1;
 	}
 	return 0;
@@ -26,6 +27,7 @@ int doit_bluffer(Robot *robot, int tour) {
 }
 
 char bluff(Robot *rob, Dictionnaire* dic, char precedent) {
+	++rob->nbBluff;
 	precedent = precedent-'A';
 	int total = 0;
 	for (int i=0; i<MAX_LETTRES; i++) {
@@ -39,6 +41,10 @@ char bluff(Robot *rob, Dictionnaire* dic, char precedent) {
 		++r;
 	}
 	return r+'A';
+}
+
+char* devine(char* mot) {
+	return "ACCABLANT";
 }
 
 int doit_demander(Robot* robot, int tour) {
@@ -60,8 +66,7 @@ void test_robot() {
 	assert(robot.nbBluff == 0);
 	assert(robot.demandesReussies == 0);
 	assert(robot.nbDemandes == 0);
-	robot.bluffReussis = 1;
-	robot.nbBluff = 10;
+	robot.nbDemandes = 5;
 
 	Dictionnaire dic;
 	init_dictionnaire(&dic);

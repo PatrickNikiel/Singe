@@ -22,22 +22,37 @@ void interroge(Partie* partie, Joueur* joueur) {
 	printf("%d%c, saisir le mot\n", n_joueur_interroge,h_joueur_interroge);
 	Mot mot;
 	init_mot(&mot);
-	saisir_mot(&mot);
+	if (joueur_interroge->humain) {
+		saisir_mot(&mot);
+	}
+	else {
+		strcpy(mot.lettres, devine(partie->mot.lettres));
+	}
 
 	Joueur* perdant = joueur_interroge;
 
+	if (!joueur->humain) {
+		++joueur->robot.nbDemandes;
+	}
 	if (!lettres_existent(&mot, &partie->mot)) {
 		printf("le mot %s ne commence pas par les lettres attendues, le joueur %d%c prend un quart de singe\n",
 				mot.lettres, n_joueur_interroge, h_joueur_interroge);
+		if (!joueur->humain) {
+			++joueur->robot.demandesReussies;
+		}
 	}
 	else if (!mot_existe(&mot)) {
 		printf("le mot %s n'existe pas, le joueur %d%c prend un quart de singe\n",
 				mot.lettres, n_joueur_interroge, h_joueur_interroge);
+		if (!joueur->humain) {
+			++joueur->robot.demandesReussies;
+		}
 	}
 	else {
 		printf("le mot %s existe, le joueur %d%c prend un quart de singe\n",mot.lettres,joueur->numero,joueur->humain?'H':'R');
 		perdant = joueur;
 	}
+
 	free_mot(&mot);
 	fin_de_la_manche(partie, perdant);
 
