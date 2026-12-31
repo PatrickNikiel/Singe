@@ -4,8 +4,9 @@
 */
 
 #pragma once
-
 #include "dictionnaire.h"
+#include "mot.h"
+
 
 /**
  * @brief Joueur de la partie

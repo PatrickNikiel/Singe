@@ -27,7 +27,6 @@ int doit_bluffer(Robot *robot, int tour) {
 }
 
 char bluff(Robot *rob, Dictionnaire* dic, char precedent) {
-	++rob->nbBluff;
 	precedent = precedent-'A';
 	int total = 0;
 	for (int i=0; i<MAX_LETTRES; i++) {
@@ -44,6 +43,8 @@ char bluff(Robot *rob, Dictionnaire* dic, char precedent) {
 }
 
 char* devine(char* mot) {
+	char* res = malloc(sizeof(char));
+	lettres_suivante(mot);
 	return "ACCABLANT";
 }
 
