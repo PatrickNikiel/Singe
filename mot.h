@@ -23,6 +23,18 @@ void init_mot(Mot* mot);
 void ajouter_lettre(Mot* mot, char lettre);
 
 /**
+ * @brief Vérifie si un mot existe dans le dictionnaire
+ * @param[in] mot Mot à vérifier
+ * @return Booléen indiquant si le mot existe dans le dictionnaire
+ */
+int mot_existe(Mot* mot);
+
+/**
+ * @brief Teste le composant mot
+*/
+void test_mot();
+
+/**
  * @brief Supprime un mot et libère sa place mémoire
  * @param[out] mot Mot à supprimer
  * @sa init_mot(Mot* mot)

@@ -41,13 +41,6 @@ typedef struct {
 } Dictionnaire;
 
 /**
- * @brief Vérifie si un mot existe dans le dictionnaire
- * @param[in] mot Mot à vérifier
- * @return Booléen indiquant si le mot existe dans le dictionnaire
- */
-int mot_existe(Mot* mot);
-
-/**
  * @brief Vérifie si une chaine de caractère est le début d'un mot
  * @param[in] mot Mot auquel doivent appartenir les lettres
  * @param[in] lettres Lettres à vérifier

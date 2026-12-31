@@ -44,7 +44,7 @@ char bluff(Robot *rob, Dictionnaire* dic, char precedent) {
 
 char* devine(char* mot) {
 	char* res = malloc(sizeof(char));
-	lettres_suivante(mot);
+	char* lettres = lettres_suivante(mot);
 	return "ACCABLANT";
 }
 

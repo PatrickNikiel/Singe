@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
-
 #include "dictionnaire.h"
+#include "mot.h"
 #include "partie.h"
 #include "joueur.h"
 #include "robot.h"
@@ -12,6 +12,7 @@ void tests() {
 	test_joueur();
 	test_robot();
 	test_partie();
+	test_mot();
 	printf("Tous les tests sont passes !\n");
 }
 
