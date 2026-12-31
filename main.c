@@ -8,11 +8,11 @@
 #include <time.h>
 
 void tests() {
+	test_mot();
 	test_dictionnaire();
 	test_joueur();
 	test_robot();
 	test_partie();
-	test_mot();
 	printf("Tous les tests sont passes !\n");
 }
 

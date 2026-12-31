@@ -102,6 +102,10 @@ char* lettres_suivante(char* mot) {
 	}
 
 	fclose(fichier);
+
+	if (strlen(resultats) <= 0) {
+		return "!";
+	}
 	return resultats;
 
 }

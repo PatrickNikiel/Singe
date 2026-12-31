@@ -1,5 +1,6 @@
 #include "robot.h"
 #include "dictionnaire.h"
+#include "mot.h"
 #include <assert.h>
 #include <math.h>
 #include <stdlib.h>
@@ -42,10 +43,18 @@ char bluff(Robot *rob, Dictionnaire* dic, char precedent) {
 	return r+'A';
 }
 
-char* devine(char* mot) {
-	char* res = malloc(sizeof(char));
-	char* lettres = lettres_suivante(mot);
-	return "ACCABLANT";
+void devine(const Mot* mot_depart, Mot* resultat) {
+	mettre_mot(resultat, mot_depart->lettres);
+	while (!mot_existe(resultat)) {
+		char* lettres = lettres_suivante(resultat->lettres);
+		printf("%s\n", lettres);
+		int rnd = rand()%strlen(lettres);
+		char c = lettres[rnd];
+		ajouter_lettre(resultat, c);
+		if (c == '!') {
+			break;
+		}
+	}
 }
 
 int doit_demander(Robot* robot, int tour) {

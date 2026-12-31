@@ -51,10 +51,11 @@ char bluff(Robot *rob, Dictionnaire* dic, char precedent);
 
 /**
  * @brief Retourne un mot aléatoire commencent par une suite de lettres
- * @param[in] mot Lettres qui vont commencer le mot retourné
+ * @param[in] mot_depart Lettres qui vont commencer le mot retourné
+ * @param[in] resultat 
  * @return Le mot aléatoire trouvé
 */
-char* devine(char* mot);
+void devine(const Mot* mot_depart, Mot* resultat);
 
 /**
  * @brief Retourne vrai si le robot doit questionner le joueur précédent

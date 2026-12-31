@@ -30,6 +30,13 @@ void ajouter_lettre(Mot* mot, char lettre);
 int mot_existe(Mot* mot);
 
 /**
+ * @brief Change le mot par une suite de caractères
+ * @param[out] mot Mot dans lequel vont être écris les caractères
+ * @param[in] lettres Lettres qui vont êtres insérées dans le mot
+*/
+void mettre_mot(Mot* mot, char* lettres);
+
+/**
  * @brief Teste le composant mot
 */
 void test_mot();

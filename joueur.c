@@ -1,6 +1,7 @@
 #include <stdio.h>
 #include "joueur.h"
 #include "dictionnaire.h"
+#include "mot.h"
 #include "partie.h"
 #include "robot.h"
 #pragma warning (disable:4996)
@@ -26,7 +27,7 @@ void interroge(Partie* partie, Joueur* joueur) {
 		saisir_mot(&mot);
 	}
 	else {
-		strcpy(mot.lettres, devine(partie->mot.lettres));
+		devine(&partie->mot, &mot);
 	}
 
 	Joueur* perdant = joueur_interroge;
