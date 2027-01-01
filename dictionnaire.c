@@ -12,7 +12,7 @@ const char* const CHEMIN_DICTIONNAIRE = "ods4.txt";
 
 void saisir_mot(Mot* mot) {
 	char lettres[MAX_LETTRES];
-	scanf("%s", &lettres);
+	scanf("%s", lettres);
 	for (int i = 0; i < strlen(lettres); ++i) 
 		ajouter_lettre(mot, lettres[i]);
 }
