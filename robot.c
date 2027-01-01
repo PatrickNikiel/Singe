@@ -28,13 +28,16 @@ int doit_bluffer(Robot *robot, int tour) {
 }
 
 char bluff(Robot *rob, Dictionnaire* dic, char precedent) {
+	printf("%c", precedent);
 	precedent = precedent-'A';
 	int total = 0;
 	for (int i=0; i<MAX_LETTRES; i++) {
+		printf("---TTT---");
+		printf("%d", precedent*MAX_LETTRES+i);
+		printf("%d",  dic->probas[0].occurences);
 		total += dic->probas[precedent*MAX_LETTRES+i].occurences;
 	}
 	int random = (rand() + (rand()<<16)) % total;
-	//printf("%d %d", random, total);
 	int r=0;
 	while (total > random) {
 		total -= dic->probas[precedent*MAX_LETTRES+r].occurences;
@@ -47,7 +50,6 @@ void devine(const Mot* mot_depart, Mot* resultat) {
 	mettre_mot(resultat, mot_depart->lettres);
 	while (!mot_existe(resultat)) {
 		char* lettres = lettres_suivante(resultat->lettres);
-		printf("%s\n", lettres);
 		int rnd = rand()%strlen(lettres);
 		char c = lettres[rnd];
 		ajouter_lettre(resultat, c);
@@ -64,9 +66,14 @@ int doit_demander(Robot* robot, int tour) {
 char complete(Robot* rob, char* mot) {
 	char* lettres;
 	lettres = lettres_suivante(mot);
-	int random = rand()%(strlen(lettres)-1);
+	int len = strlen(lettres);
+	int random = 0;
+	if (len > 1) {
+		random = rand()%(strlen(lettres)-1);
+	}
+	char resultat = lettres[random];
 	free(lettres);
-	return lettres[random];
+	return resultat;
 }
 
 void test_robot() {

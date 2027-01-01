@@ -85,9 +85,9 @@ void test_partie() {
 	prochain_tour(&partie, 'G');
 	prochain_tour(&partie, 'U');
 	prochain_tour(&partie, 'E');
+	printf("Adresse dic.probas : %p\n", (void*)dic.probas);
 	prochain_tour(&partie, '?'); //Impossibilité de trouver
-
-	free_partie(&partie);
 	assert(partie.state == PARTIE_OFF);
+	free_partie(&partie);
 	printf("FIN TEST - partie reussi\n");
 }

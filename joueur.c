@@ -28,6 +28,11 @@ void interroge(Partie* partie, Joueur* joueur) {
 	}
 	else {
 		devine(&partie->mot, &mot);
+		char prec = mot.lettres[mot.longueur-1];
+		if (mot.longueur > 1 && prec=='!') {
+			mot.lettres[mot.longueur-1] = bluff(&joueur_interroge->robot, partie->dic, mot.lettres[mot.longueur-2]);
+		}
+		printf("%s\n", mot.lettres);
 	}
 
 	Joueur* perdant = joueur_interroge;
@@ -63,23 +68,25 @@ void joue(Joueur* joueur, Partie* partie, char action_forcee) {
 	printf("%d%c, (%s)\n", joueur->numero, joueur->humain ? 'H' : 'R', partie->mot.lettres);
 	char input = action_forcee;
 	if (action_forcee == ' ') {
-		if (joueur->humain) {
-			scanf(" %c", &input);
-		}
-		else {
-			if (doit_demander(&joueur->robot, partie->tour)) {
-				input = '?';
+		do {
+			if (joueur->humain) {
+				scanf(" %c", &input);
 			}
 			else {
-				if (doit_bluffer(&joueur->robot, partie->tour)) {
-					input = bluff(&joueur->robot, partie->dic, 'A');
+				if (doit_demander(&joueur->robot, partie->tour)) {
+					input = '?';
 				}
 				else {
-					input = complete(&joueur->robot, "AB");
+					if (doit_bluffer(&joueur->robot, partie->tour) && partie->mot.longueur>0) {
+						input = bluff(&joueur->robot, partie->dic, partie->mot.lettres[partie->mot.longueur]);
+					}
+					else {
+						input = complete(&joueur->robot, partie->mot.lettres);
+					}
 				}
+				printf("%c\n", input);
 			}
-			printf("%c\n", input);
-		}
+		} while (input == '?' && partie->mot.longueur <= 0);
 	}
 
 	if (input == '!') {

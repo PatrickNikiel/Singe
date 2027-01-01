@@ -21,6 +21,9 @@ void init_dictionnaire(Dictionnaire* dic) {
 	dic->totalProbas = 0;
 	dic->longueurMax = 0;
 	dic->probas = (Probabilite*) malloc(sizeof(Probabilite)*MAX_LETTRES*MAX_LETTRES);
+	if (dic->probas == NULL) {
+		printf("Echec allocation mémoire");
+	}
 
 	for (int a=0; a<MAX_LETTRES; a++) {
 		for (int b=0; b<MAX_LETTRES; b++) {
@@ -62,22 +65,29 @@ char* lettres_suivante(char* mot) {
 	char ligne[100];
 	char* resultats;
 	resultats = malloc(sizeof(char)*(MAX_LETTRES+1));
-	for (int i=0; i<MAX_LETTRES; i++) {
+	for (int i=0; i<MAX_LETTRES+1; i++) {
 		resultats[i] = '\0';
 	}
-
 	if (fichier == NULL) {
 		return resultats;
 	}
 
 	int i = 0;
 	int mot_len = strlen(mot);
+	if (mot_len == 0) {
+		for (int i=0; i<MAX_LETTRES; i++) {
+			resultats[i] = 'A'+i;
+		}
+		fclose(fichier);
+		return resultats;
+	}
+
 	while (fgets(ligne, sizeof(ligne), fichier) != NULL) {
 		i = 0;
-		while (ligne[i] != '\0' && mot[i] != '\0' && ligne[i] == mot[i]) {
+		while (ligne[i] != '\0' && mot[i] != '\0' && ligne[i] == mot[i]) { //Tant que le mot est le même est qu'aucun des deux se finis
 			i++;
 		}
-		if (i == 0) break;
+		if (i == 0) break; //On arrete si on depasse la premiere lettre (dictionnaire alphabétique)
 	
 		if (i >= mot_len) {
 			int res_len = strlen(resultats);
@@ -104,7 +114,7 @@ char* lettres_suivante(char* mot) {
 	fclose(fichier);
 
 	if (strlen(resultats) <= 0) {
-		return "!";
+		resultats[0] = '!';
 	}
 	return resultats;
 
@@ -124,7 +134,11 @@ void test_dictionnaire() {
 	assert(dic.probas[('A'-'A')*MAX_LETTRES+'C'].occurences > 0);
 
 	char* lettres = lettres_suivante("ACA");
+	printf("%s", lettres);
 	assert(strcmp(lettres, "BCDGJLNRTU")==0);
+	free(lettres);
+	lettres = lettres_suivante("ZC");
+	assert(strcmp(lettres, "!")==0);
 	free(lettres);
 
 	free_dictionnaire(&dic);
