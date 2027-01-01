@@ -27,23 +27,26 @@ int doit_bluffer(Robot *robot, int tour) {
 	return decision(robot->bluffReussis, robot->nbBluff, tour);
 }
 
-char bluff(Robot *rob, Dictionnaire* dic, char precedent) {
-	printf("%c", precedent);
-	precedent = precedent-'A';
+char bluff(Robot* rob, Dictionnaire* dic, char precedent) {
+
+	int indice = precedent - 'A';
 	int total = 0;
-	for (int i=0; i<MAX_LETTRES; i++) {
-		printf("---TTT---");
-		printf("%d", precedent*MAX_LETTRES+i);
-		printf("%d",  dic->probas[0].occurences);
-		total += dic->probas[precedent*MAX_LETTRES+i].occurences;
+	for (int i = 0; i < MAX_LETTRES; i++) {
+		total += dic->probas[indice * MAX_LETTRES + i].occurences;
 	}
-	int random = (rand() + (rand()<<16)) % total;
-	int r=0;
-	while (total > random) {
-		total -= dic->probas[precedent*MAX_LETTRES+r].occurences;
-		++r;
+	int random = rand()%total-1;
+	printf("total=%d random=%d\n", total, random);
+	for (int r = 0; r < MAX_LETTRES; r++) {
+		int occurrences =
+			dic->probas[indice * MAX_LETTRES + r].occurences;
+		printf("Lettre %c : occurrences=%d, random=%d\n",
+			'A' + r, occurrences, random);
+				if (random < occurrences) {
+			return 'A' + r;
+		}
+		random -= occurrences;
 	}
-	return r+'A';
+	return 'A';
 }
 
 void devine(const Mot* mot_depart, Mot* resultat) {

@@ -5,6 +5,7 @@
 #include <string.h>
 #include "mot.h"
 #include "dictionnaire.h"
+#pragma warning(disable:4996)
 
 void init_mot(Mot* mot) {
 	mot->longueur = 0;
